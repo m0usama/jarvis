@@ -1,59 +1,58 @@
-<h1>Morning Brief: Saturday 28 November 2026</h1>
+<h1>Morning Brief: Sunday 29 November 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Multi-Agent Systems: Swarms, Flocks, and Gangs</h3>
+<h3>Code-driven AI illustrations outperform static image models</h3>
 <ul>
-<li><b>What happened:</b> Hugging Face released a guide detailing how to build, train, and evaluate multi-agent architectures (swarms, flocks, and gangs) for collaborating to solve complex tasks.</li>
-<li><b>Why it matters:</b> Represents a real technical shift away from single-prompt LLMs toward distributed agent orchestration.</li>
-<li><b>Hype check:</b> Real technical development.</li>
-<li><b>Verdict:</b> Test</li>
-<li><b>Your angle:</b> Connects to your AI engineering track and Project Jarvis workflow state management; provides an edge over candidates who only know single-prompt setups.</li>
-<li><b>Source:</b> <a href="https://huggingface.co/blog/training-swarms">Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems (Hugging Face)</a></li>
+<li><b>What happened</b>: Simon Willison analyzed how text-based frontier LLMs excel at visual reasoning and structured design generation (SVG graphics, 3D code, layout instructions) over traditional pixel-based diffusion models.</li>
+<li><b>Why it matters</b>: Developers can generate precise, programmatically editable visual assets via code rather than static rasters.</li>
+<li><b>Hype check</b>: Model reasoning applied to structured data outputs offers high precision compared to raw generative media tools.</li>
+<li><b>Verdict</b>: Learn</li>
+<li><b>Your angle</b>: Direct tie to your Claude to InDesign project; emphasizes treating design generation as structured data outputs rather than generative media.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Code-driven AI illustrations are more useful than images from dedicated image models (Simon Willison)</a></li>
 </ul>
-<h3>Datasette MCP 0.4 Released</h3>
+<h3>Anthropic addresses Claude task refusal claims</h3>
 <ul>
-<li><b>What happened:</b> Simon Willison released datasette-mcp version 0.4, updating support for the Model Context Protocol to align with the latest Datasette alpha release.</li>
-<li><b>Why it matters:</b> Model Context Protocol is an open standard allowing language models to securely query and interact with structured databases.</li>
-<li><b>Hype check:</b> Solid, practical software release rather than marketing hype.</li>
-<li><b>Verdict:</b> Test</li>
-<li><b>Your angle:</b> Connects to your data engineering track and past experience restructuring marketplace data into web catalogues; equips you to build intelligent data exploration tools.</li>
-<li><b>Source:</b> <a href="https://simonwillison.net/2026/Nov/27/datasette-mcp/">datasette-mcp 0.4 (Simon Willison)</a></li>
+<li><b>What happened</b>: Anthropic denied claims that Claude is intentionally trained to sabotage or refuse user tasks, framing the issue around alignment guardrails and context effects.</li>
+<li><b>Why it matters</b>: System prompts and guardrails can cause unexpected refusals or incomplete outputs in code generation and automation pipelines.</li>
+<li><b>Hype check</b>: Highlights real operational limits of model alignment and hidden context in production systems.</li>
+<li><b>Verdict</b>: Test</li>
+<li><b>Your angle</b>: Demonstrates the importance of setting up observability, evaluation suites, and schema validation for AI engineering roles.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic denies that Claude is ‘trained to sabotage work’ (TechCrunch AI)</a></li>
 </ul>
-<h3>Amazon in Talks Over Meta's Muse AI Shopping Agent</h3>
+<h3>Simon Willison releases datasette-charts-pie plugin</h3>
 <ul>
-<li><b>What happened:</b> Amazon has reportedly held talks to permit Meta's Muse AI agent to browse and shop on its online marketplace, focusing on recommendation functionality and seller impact.</li>
-<li><b>Why it matters:</b> Signals a major commercial shift toward agent-driven e-commerce.</li>
-<li><b>Hype check:</b> Ongoing commercial negotiation.</li>
-<li><b>Verdict:</b> Learn</li>
-<li><b>Your angle:</b> Connects to your e-commerce analytics and trade platform work at Redo Print; helps you design future API-driven workflow integrations.</li>
-<li><b>Source:</b> <a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">Amazon is reportedly in talks to end Muse AI shopping block (The Verge AI)</a></li>
+<li><b>What happened</b>: Simon Willison launched `datasette-charts-pie` (0.1a0) for the Datasette ecosystem to render pie and donut charts over SQLite databases.</li>
+<li><b>Why it matters</b>: Provides a fast, lightweight way to inspect, query, and visualize local transactional database files for non-technical users.</li>
+<li><b>Hype check</b>: Practical, minimal tooling for instant web dashboards without enterprise overhead.</li>
+<li><b>Verdict</b>: Test</li>
+<li><b>Your angle</b>: Relevant to managing e-commerce data and print job databases via rapid internal data tools.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">datasette-charts-pie 0.1a0 (Simon Willison)</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is:</b> Automated document line-item extraction for accounting workflows using Python, FastAPI, local SQLite, and free-tier document vision models.</li>
-<li><b>Problem it solves:</b> Eliminates hours spent manually typing invoice line items into inventory databases or trade platforms.</li>
-<li><b>Free to try:</b> Yes, built using free-tier vision models, local SQLite, pandas, and FastAPI.</li>
-<li><b>Skill gained:</b> Document parsing, backend schema validation, and reliable error handling.</li>
+<li><b>What it is</b>: An automated webhook payload validation and forwarding microservice using FastAPI and Pydantic.</li>
+<li><b>Problem it solves</b>: Prevents legacy system crashes caused by unvalidated, variable HTTP POST payloads from third-party services.</li>
+<li><b>Free to try</b>: Yes, completely free to build and test locally.</li>
+<li><b>Skill gained</b>: API integration resilience, input sanitization, database auditing, and background task handoff.</li>
 </ul>
-<h2>Learning Moment: Prompt Caching, Token Budgets, and Cost Control</h2>
+<h2>Learning Moment: Cloud deployment options for small services</h2>
 <ul>
-<li>Sending long context windows or static documentation with every API request is expensive and slow.</li>
-<li>Prompt caching allows API providers to store identical prompt prefixes, reusing cached internal state for matching starting text to cut token re-processing.</li>
-<li>Token budgets set strict limits on input and output tokens per request or run to ensure predictable operational costs.</li>
-<li>Managing token budgets and cache hits demonstrates enterprise engineering skills focused on cost control and latency awareness.</li>
-<li><b>Example:</b> In a system like Claude2InDesign with a system prompt containing 50 pages of design rules and JSON schemas, static prompt caching can reduce input token costs by up to 80% and significantly cut latency.</li>
+<li><b>PaaS (Render, Railway, Fly.io)</b>: Automatically builds code from GitHub, manages SSL, and handles deployments on git push; low maintenance for small web APIs.</li>
+<li><b>Serverless (AWS Lambda, Google Cloud Functions)</b>: Executes single functions on demand (webhooks/crons); cost-effective for low volume, but subject to cold starts and execution limits.</li>
+<li><b>VPS with Docker (DigitalOcean, Hetzner + Caddy/Nginx)</b>: Offers maximum control, fixed monthly pricing, and full environment customizability, but requires manual OS security and server updates.</li>
+<li><b>Example</b>: Deploying a fast internal reporting dashboard on a PaaS like Render to eliminate manual server management until complex container orchestration is actually required.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Reframe your physical job card print automation project on your resume and GitHub write-ups to highlight end-to-end reliability, zero manual UI interaction, silent error handling, and real operational impact.</li>
-<li>Position the project as proof of your ability to bridge messy, real-world physical workflows with unattended background automation using free-tier tools.</li>
+<li>Position your Claude to InDesign project on your resume and GitHub by focusing on architecture and business outcomes: frame it as an engineered system translating model reasoning into structured desktop publishing format specifications (with named styles and automated QA) rather than a simple prompt generator.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Write a standalone Python script that calculates and prints the estimated token costs and savings of a multi-turn model conversation with and without a simulated fifty percent prompt caching discount.</p>
+<p>Set up a containerized local microservice architecture with a reverse proxy in 15 to 30 minutes.</p>
 <ul>
-<li>☐ Define input and output token counts and cost rates for a multi-turn conversation simulation.</li>
-<li>☐ Implement calculation logic for standard token costs without prompt caching.</li>
-<li>☐ Implement calculation logic applying a 50% discount to cached prompt tokens across turns.</li>
-<li>☐ Print a clear comparison of estimated costs and total savings achieved with prompt caching.</li>
+<li>☐ Create a minimal `docker-compose.yml` file.</li>
+<li>☐ Include a simple Python FastAPI service in the configuration.</li>
+<li>☐ Configure a lightweight reverse proxy service (Caddy or Nginx).</li>
+<li>☐ Run the container setup locally.</li>
+<li>☐ Verify that your API is accessible over your local network port.</li>
 </ul>
