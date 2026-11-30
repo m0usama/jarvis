@@ -1,13 +1,6 @@
 {
- "curriculum_index": 53,
+ "curriculum_index": 54,
  "seen": [
-  "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-  "https://www.theverge.com/ai-artificial-intelligence/1017906/jack-dorsey-block-dessa-ai-voice-speech",
-  "https://techcrunch.com/2026/10/23/from-toast-to-bessemer-who-founders-will-hear-from-at-techcrunch-founder-summit-2026/",
-  "https://www.theverge.com/podcast/1017447/iphone-duo-ipad-review-score-vergecast",
-  "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-  "https://huggingface.co/blog/allenai/litpivot",
-  "https://openai.com/index/securing-our-frontier-model-training-environment",
   "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
   "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
   "https://www.theverge.com/ai-artificial-intelligence/1018187/pennsylvania-ai-deceptive-advertising-act",
@@ -400,10 +393,16 @@
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
  ],
  "missions": [
-  "Write a pytest script mocking an external model response to verify parsing and error handling for job card data.",
   "Write a Python script that sanitises input text and wraps it in delimited tags with basic override phrase detection.",
   "Write a Python script using Pydantic defining a validated JobCard schema that rejects non-positive quantities and disallowed print stocks.",
   "Write a Python script that parses messy OCR text into structured data.",
@@ -432,10 +431,10 @@
   "Write a Python script that securely loads configuration via environment variables with validation.",
   "Write a Python function that wraps model calls and logs prompt metadata and latency to a J.S.O.N. lines file.",
   "Write a Python script calculating token costs and savings with simulated prompt caching discounts.",
-  "Create a local docker-compose setup combining FastAPI and Caddy."
+  "Create a local docker-compose setup combining FastAPI and Caddy.",
+  "Write a Python script using Pydantic to validate structured JSON outputs."
  ],
  "opportunities": [
-  "Automated schema drift logging with Pydantic",
   "Deterministic document boundary input sanitisation",
   "Automated Extraction Validation with Instructor",
   "Local media and document feature extraction",
@@ -464,6 +463,7 @@
   "Local SQLite data charting and visualization",
   "Structured local L.L.M. trace wrapper logging",
   "Automated document line item database extraction pipeline",
-  "Automated FastAPI Webhook Validation Microservice Architecture"
+  "Automated FastAPI Webhook Validation Microservice Architecture",
+  "Automated supplier price list data extraction pipeline"
  ]
 }

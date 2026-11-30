@@ -1,12 +1,11 @@
-# Sources for 2026-11-29 (full)
+# Sources for 2026-11-30 (full)
 
-Learning concept: Cloud deployment options for small services
+Learning concept: Testing strategy for data and AI code
 
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) (TechCrunch AI, 28 Nov 20:45 UTC)
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) (The Verge AI, 28 Nov 13:54 UTC)
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) (TechCrunch AI, 28 Nov 17:46 UTC)
-- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (Simon Willison, 28 Nov 17:45 UTC)
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) (TechCrunch AI, 28 Nov 14:00 UTC)
-- [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) (Simon Willison, 28 Nov 06:28 UTC)
-
-Feeds that failed: Google DeepMind
+- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) (Hugging Face, 30 Nov 11:16 UTC)
+- [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) (Simon Willison, 29 Nov 23:58 UTC)
+- [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) (Simon Willison, 29 Nov 22:28 UTC)
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) (TechCrunch AI, 29 Nov 21:54 UTC)
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) (The Verge AI, 29 Nov 16:43 UTC)
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch AI, 29 Nov 21:29 UTC)
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) (TechCrunch AI, 29 Nov 15:36 UTC)

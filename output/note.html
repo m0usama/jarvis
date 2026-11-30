@@ -1,58 +1,68 @@
-<h1>Morning Brief: Sunday 29 November 2026</h1>
+<h1>Morning Brief: Monday 30 November 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Code-driven AI illustrations outperform static image models</h3>
+<h3>Coding is solved—now what do we do? - Simon Willison</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison analyzed how text-based frontier LLMs excel at visual reasoning and structured design generation (SVG graphics, 3D code, layout instructions) over traditional pixel-based diffusion models.</li>
-<li><b>Why it matters</b>: Developers can generate precise, programmatically editable visual assets via code rather than static rasters.</li>
-<li><b>Hype check</b>: Model reasoning applied to structured data outputs offers high precision compared to raw generative media tools.</li>
+<li><b>What happened</b>: Simon Willison appeared on Lenny's Podcast to discuss how software engineering has shifted since April, focusing on what happens when code generation is commoditised.</li>
+<li><b>Why it matters</b>: It marks a clear professional pivot from writing boilerplate syntax to architectural design, verification, and system reliability.</li>
+<li><b>Hype check</b>: Genuine development in how developers spend their time.</li>
 <li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: Direct tie to your Claude to InDesign project; emphasizes treating design generation as structured data outputs rather than generative media.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Code-driven AI illustrations are more useful than images from dedicated image models (Simon Willison)</a></li>
+<li><b>Your angle</b>: Connects directly to your work on Project Jarvis, where you built a scheduled Python pipeline with LLM integration, giving you an advantage in system orchestration.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</a></li>
 </ul>
-<h3>Anthropic addresses Claude task refusal claims</h3>
+<h3>Rocket, an Indian rival to Lovable and Replit, is shutting down</h3>
 <ul>
-<li><b>What happened</b>: Anthropic denied claims that Claude is intentionally trained to sabotage or refuse user tasks, framing the issue around alignment guardrails and context effects.</li>
-<li><b>Why it matters</b>: System prompts and guardrails can cause unexpected refusals or incomplete outputs in code generation and automation pipelines.</li>
-<li><b>Hype check</b>: Highlights real operational limits of model alignment and hidden context in production systems.</li>
-<li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Demonstrates the importance of setting up observability, evaluation suites, and schema validation for AI engineering roles.</li>
-<li><b>Source</b>: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic denies that Claude is ‘trained to sabotage work’ (TechCrunch AI)</a></li>
+<li><b>What happened</b>: Indian AI application builder Rocket is shutting down after backers canceled a planned funding round, leaving minimal runway.</li>
+<li><b>Why it matters</b>: It highlights brutal market realities facing wrapper startups and low-barrier coding tools that lack deep defensibility.</li>
+<li><b>Hype check</b>: Real market correction; ignore the hype around fragile no-code AI builders.</li>
+<li><b>Verdict</b>: Ignore</li>
+<li><b>Your angle</b>: Connects to your work building Claude2InDesign during your placement, where you created a real proprietary system solving operational problems.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">Rocket, an Indian rival to Lovable and Replit, is shutting down</a></li>
 </ul>
-<h3>Simon Willison releases datasette-charts-pie plugin</h3>
+<h3>sqlite-utils 4.2.2</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison launched `datasette-charts-pie` (0.1a0) for the Datasette ecosystem to render pie and donut charts over SQLite databases.</li>
-<li><b>Why it matters</b>: Provides a fast, lightweight way to inspect, query, and visualize local transactional database files for non-technical users.</li>
-<li><b>Hype check</b>: Practical, minimal tooling for instant web dashboards without enterprise overhead.</li>
+<li><b>What happened</b>: Simon Willison reported the release of sqlite-utils version 4.2.2, a sizable bugfix release featuring numerous community contributors.</li>
+<li><b>Why it matters</b>: It demonstrates the ongoing vitality and reliability of lightweight local data tooling for developers.</li>
+<li><b>Hype check</b>: Real and useful software update.</li>
 <li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Relevant to managing e-commerce data and print job databases via rapid internal data tools.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">datasette-charts-pie 0.1a0 (Simon Willison)</a></li>
+<li><b>Your angle</b>: Connects to your background in data engineering and experience managing databases at Redo Print and Design, building rapid local data prototyping skills.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">sqlite-utils 4.2.2</a></li>
+</ul>
+<h3>Jensen Huang scheduled to testify before Congress this week</h3>
+<ul>
+<li><b>What happened</b>: Nvidia CEO Jensen Huang and General Counsel Tim Teter are scheduled to testify before both houses of Congress this week, including closed-door sessions.</li>
+<li><b>Why it matters</b>: It signals increasing regulatory scrutiny on the hardware and semiconductor giants powering the AI boom.</li>
+<li><b>Hype check</b>: Real political and industry development, but no direct engineering link.</li>
+<li><b>Verdict</b>: Ignore</li>
+<li><b>Your angle</b>: Does not connect to your practical work, so we pass over the weak link.</li>
+<li><b>Source</b>: <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">Jensen Huang scheduled to testify before Congress this week</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: An automated webhook payload validation and forwarding microservice using FastAPI and Pydantic.</li>
-<li><b>Problem it solves</b>: Prevents legacy system crashes caused by unvalidated, variable HTTP POST payloads from third-party services.</li>
-<li><b>Free to try</b>: Yes, completely free to build and test locally.</li>
-<li><b>Skill gained</b>: API integration resilience, input sanitization, database auditing, and background task handoff.</li>
+<li>What it is: Automated email ingestion and processing parser using Python and lightweight regex or local LLM extraction for supplier price lists.</li>
+<li>Problem it solves: Messy real-world unstructured vendor data clogging up manual review queues.</li>
+<li>Free to try: Entirely free using standard Python libraries.</li>
+<li>Skill gained: Strengthens data transformation, API integration, and robust workflow automation.</li>
 </ul>
-<h2>Learning Moment: Cloud deployment options for small services</h2>
+<h2>Learning Moment: Testing strategy for data and AI code</h2>
 <ul>
-<li><b>PaaS (Render, Railway, Fly.io)</b>: Automatically builds code from GitHub, manages SSL, and handles deployments on git push; low maintenance for small web APIs.</li>
-<li><b>Serverless (AWS Lambda, Google Cloud Functions)</b>: Executes single functions on demand (webhooks/crons); cost-effective for low volume, but subject to cold starts and execution limits.</li>
-<li><b>VPS with Docker (DigitalOcean, Hetzner + Caddy/Nginx)</b>: Offers maximum control, fixed monthly pricing, and full environment customizability, but requires manual OS security and server updates.</li>
-<li><b>Example</b>: Deploying a fast internal reporting dashboard on a PaaS like Render to eliminate manual server management until complex container orchestration is actually required.</li>
+<li>Testing data and AI systems is fundamentally different because inputs and outputs are probabilistic rather than deterministic.</li>
+<li>LLMs or data pipelines can yield slightly different outputs, missing columns, or malformed JSON compared to traditional deterministic functions.</li>
+<li>Robust testing prevents silent failures where pipelines run successfully but insert corrupted or nonsensical data downstream.</li>
+<li><b>Example:</b> Writing a schema validation test using Python and Pydantic to verify that every record coming out of an automated data enrichment step matches expected types before touching a database.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Position your Claude to InDesign project on your resume and GitHub by focusing on architecture and business outcomes: frame it as an engineered system translating model reasoning into structured desktop publishing format specifications (with named styles and automated QA) rather than a simple prompt generator.</li>
+<li>Frame your placement at Redo Print and Design Ltd on your CV and GitHub as engineering case studies rather than listing generic duties.</li>
+<li>Describe the exact physical business bottleneck, the Python and workflow tools used, and the measurable time saved to turn your print industry experience into a powerful differentiator.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Set up a containerized local microservice architecture with a reverse proxy in 15 to 30 minutes.</p>
+<p>Write a Python script that validates a sample JSON payload from an AI output against a strict Pydantic model, catching missing fields gracefully.</p>
 <ul>
-<li>☐ Create a minimal `docker-compose.yml` file.</li>
-<li>☐ Include a simple Python FastAPI service in the configuration.</li>
-<li>☐ Configure a lightweight reverse proxy service (Caddy or Nginx).</li>
-<li>☐ Run the container setup locally.</li>
-<li>☐ Verify that your API is accessible over your local network port.</li>
+<li>☐ Set up a Python environment with Pydantic installed</li>
+<li>☐ Define a strict Pydantic model for the expected AI output schema</li>
+<li>☐ Create a sample JSON payload with valid data to test success states</li>
+<li>☐ Create a malformed or incomplete JSON payload to test error handling</li>
+<li>☐ Write validation logic to catch missing fields gracefully and output descriptive messages</li>
 </ul>
