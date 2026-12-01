@@ -1,20 +1,6 @@
 {
- "curriculum_index": 54,
+ "curriculum_index": 55,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
-  "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-  "https://www.theverge.com/ai-artificial-intelligence/1018187/pennsylvania-ai-deceptive-advertising-act",
-  "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/",
-  "https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/",
-  "https://simonwillison.net/2026/Oct/24/battledrones/",
-  "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/",
-  "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
-  "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
-  "https://simonwillison.net/2026/Oct/25/seam-cutter/",
-  "https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/",
-  "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
-  "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
-  "https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/",
   "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
   "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
   "https://www.theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics",
@@ -400,10 +386,23 @@
   "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
   "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "https://openai.com/index/openai-aws-reinvent-2026",
+  "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "https://huggingface.co/blog/allenai/dr-tulu2",
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
  ],
  "missions": [
-  "Write a Python script that sanitises input text and wraps it in delimited tags with basic override phrase detection.",
   "Write a Python script using Pydantic defining a validated JobCard schema that rejects non-positive quantities and disallowed print stocks.",
   "Write a Python script that parses messy OCR text into structured data.",
   "Write a Python script that validates an incoming webhook payload and stores the enriched record in SQLite.",
@@ -432,10 +431,10 @@
   "Write a Python function that wraps model calls and logs prompt metadata and latency to a J.S.O.N. lines file.",
   "Write a Python script calculating token costs and savings with simulated prompt caching discounts.",
   "Create a local docker-compose setup combining FastAPI and Caddy.",
-  "Write a Python script using Pydantic to validate structured JSON outputs."
+  "Write a Python script using Pydantic to validate structured JSON outputs.",
+  "Write a Python script using regular expressions to detect prompt injection phrases in incoming text."
  ],
  "opportunities": [
-  "Deterministic document boundary input sanitisation",
   "Automated Extraction Validation with Instructor",
   "Local media and document feature extraction",
   "Webhook enrichment and CRM integration pipelines",
@@ -464,6 +463,7 @@
   "Structured local L.L.M. trace wrapper logging",
   "Automated document line item database extraction pipeline",
   "Automated FastAPI Webhook Validation Microservice Architecture",
-  "Automated supplier price list data extraction pipeline"
+  "Automated supplier price list data extraction pipeline",
+  "FastAPI request validation with Pydantic"
  ]
 }
