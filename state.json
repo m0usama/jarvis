@@ -1,20 +1,6 @@
 {
- "curriculum_index": 55,
+ "curriculum_index": 56,
  "seen": [
-  "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
-  "https://simonwillison.net/2026/Oct/26/gpt-61-terra/",
-  "https://www.theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics",
-  "https://openai.com/index/greptile-code-review-codex-astra",
-  "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
-  "https://simonwillison.net/2026/Oct/26/jason-koebler/",
-  "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
-  "https://techcrunch.com/2026/10/26/anthropics-ipo-filing-reveals-its-strategy-for-keeping-enterprise-customers-hooked/",
-  "https://simonwillison.net/2026/Oct/26/webframe-evaluation/",
-  "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-  "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-  "https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/",
-  "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/",
-  "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
   "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
   "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
   "https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/",
@@ -400,10 +386,23 @@
   "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
   "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "https://simonwillison.net/2026/Dec/2/datasette/",
+  "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "https://huggingface.co/blog/allenai/molmoweb2",
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "https://openai.com/index/expanding-our-salesforce-partnership",
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
  ],
  "missions": [
-  "Write a Python script using Pydantic defining a validated JobCard schema that rejects non-positive quantities and disallowed print stocks.",
   "Write a Python script that parses messy OCR text into structured data.",
   "Write a Python script that validates an incoming webhook payload and stores the enriched record in SQLite.",
   "Build a FastAPI endpoint returning two-hundred-and-two while executing an asynchronous background logging task.",
@@ -432,10 +431,10 @@
   "Write a Python script calculating token costs and savings with simulated prompt caching discounts.",
   "Create a local docker-compose setup combining FastAPI and Caddy.",
   "Write a Python script using Pydantic to validate structured JSON outputs.",
-  "Write a Python script using regular expressions to detect prompt injection phrases in incoming text."
+  "Write a Python script using regular expressions to detect prompt injection phrases in incoming text.",
+  "Write a Python script using pandas to generate and log basic summary metrics from a CSV dataset."
  ],
  "opportunities": [
-  "Automated Extraction Validation with Instructor",
   "Local media and document feature extraction",
   "Webhook enrichment and CRM integration pipelines",
   "Headless payload validation using Python jsonschema",
@@ -464,6 +463,7 @@
   "Automated document line item database extraction pipeline",
   "Automated FastAPI Webhook Validation Microservice Architecture",
   "Automated supplier price list data extraction pipeline",
-  "FastAPI request validation with Pydantic"
+  "FastAPI request validation with Pydantic",
+  "Lightweight local webhook event logging"
  ]
 }
