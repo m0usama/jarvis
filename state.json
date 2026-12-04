@@ -1,20 +1,6 @@
 {
- "curriculum_index": 56,
+ "curriculum_index": 57,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/1019921/openai-breakthrough-math-computer-science-physics",
-  "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
-  "https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/",
-  "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai",
-  "https://huggingface.co/blog/LiquidAI/lfm3",
-  "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-  "https://huggingface.co/blog/allenai/novelty-bench",
-  "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-  "https://openai.com/index/retell-ai",
-  "https://openai.com/index/oracle-apps-in-chatgpt",
-  "https://simonwillison.net/2026/Oct/28/ted-sanders/",
-  "https://www.theverge.com/ai-artificial-intelligence/1021644/adam-mosseri-instagram-ai-negativity",
-  "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
-  "https://techcrunch.com/2026/10/28/google-expands-ai-search-ads-globally-as-core-ad-growth-slows/",
   "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
   "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
   "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
@@ -400,10 +386,23 @@
   "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
   "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
   "https://openai.com/index/expanding-our-salesforce-partnership",
-  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "https://huggingface.co/blog/qwen4",
+  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+  "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+  "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+  "https://huggingface.co/blog/allenai/molmo3",
+  "https://openai.com/business/customer-stories/intuit",
+  "https://openai.com/index/how-we-measure-alignment",
+  "https://openai.com/business/customer-stories/pillsbury"
  ],
  "missions": [
-  "Write a Python script that parses messy OCR text into structured data.",
   "Write a Python script that validates an incoming webhook payload and stores the enriched record in SQLite.",
   "Build a FastAPI endpoint returning two-hundred-and-two while executing an asynchronous background logging task.",
   "Write a Python script using filelock to safely handle concurrent file updates across processes.",
@@ -432,10 +431,10 @@
   "Create a local docker-compose setup combining FastAPI and Caddy.",
   "Write a Python script using Pydantic to validate structured JSON outputs.",
   "Write a Python script using regular expressions to detect prompt injection phrases in incoming text.",
-  "Write a Python script using pandas to generate and log basic summary metrics from a CSV dataset."
+  "Write a Python script using pandas to generate and log basic summary metrics from a CSV dataset.",
+  "Write a Python script that extracts structured data from a messy text file and validates it with Pydantic."
  ],
  "opportunities": [
-  "Local media and document feature extraction",
   "Webhook enrichment and CRM integration pipelines",
   "Headless payload validation using Python jsonschema",
   "Local file locking for process isolation",
@@ -464,6 +463,7 @@
   "Automated FastAPI Webhook Validation Microservice Architecture",
   "Automated supplier price list data extraction pipeline",
   "FastAPI request validation with Pydantic",
-  "Lightweight local webhook event logging"
+  "Lightweight local webhook event logging",
+  "Local SQLite Database Inspection Workflow"
  ]
 }
