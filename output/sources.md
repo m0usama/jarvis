@@ -1,20 +1,17 @@
-# Sources for 2026-12-04 (full)
+# Sources for 2026-12-05 (full)
 
-Learning concept: Document processing: OCR and extraction pipelines
+Learning concept: CRM and data enrichment integration patterns
 
-- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) (TechCrunch AI, 04 Dec 00:35 UTC)
-- [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/) (TechCrunch AI, 04 Dec 00:14 UTC)
-- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) (Hugging Face, 04 Dec 00:00 UTC)
-- [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) (Simon Willison, 03 Dec 23:59 UTC)
-- [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress) (The Verge AI, 03 Dec 18:15 UTC)
-- [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors) (The Verge AI, 03 Dec 17:59 UTC)
-- [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/) (TechCrunch AI, 03 Dec 22:22 UTC)
-- [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate) (The Verge AI, 03 Dec 15:22 UTC)
-- [NSA advises immediate transition to quantum-safe crypto. What you should know.](https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/) (Ars Technica, 03 Dec 19:28 UTC)
-- [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) (Simon Willison, 03 Dec 19:04 UTC)
-- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) (Hugging Face, 03 Dec 15:55 UTC)
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) (OpenAI, 03 Dec 14:00 UTC)
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) (OpenAI, 03 Dec 12:00 UTC)
-- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) (OpenAI, 03 Dec 08:00 UTC)
+- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) (Simon Willison, 05 Dec 06:14 UTC)
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) (TechCrunch AI, 05 Dec 01:29 UTC)
+- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch AI, 05 Dec 00:14 UTC)
+- [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) (Simon Willison, 04 Dec 23:54 UTC)
+- [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) (Simon Willison, 04 Dec 23:34 UTC)
+- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) (TechCrunch AI, 04 Dec 22:07 UTC)
+- [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth) (The Verge AI, 04 Dec 13:45 UTC)
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) (OpenAI, 04 Dec 16:00 UTC)
+- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (Hugging Face, 04 Dec 15:30 UTC)
+- [DoorDash systems were hacked using ‘automated AI tools’](https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach) (The Verge AI, 04 Dec 08:57 UTC)
+- [AI video can now reframe reality, making it harder than ever to tell what’s real](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat) (The Verge AI, 04 Dec 07:00 UTC)
 
 Feeds that failed: Google DeepMind
