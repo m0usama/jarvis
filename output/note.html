@@ -1,68 +1,58 @@
-<h1>Morning Brief: Saturday 5 December 2026</h1>
+<h1>Morning Brief: Sunday 6 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Datasette Lite Runs Client-Side in WebAssembly</h3>
+<h3>Datasette Agent &amp; datasette-llm 0.2a0 Released</h3>
 <ul>
-<li><b>What happened:</b> Simon Willison highlighted Datasette Lite, which packages the server-side Datasette Python web app to run entirely inside the client browser via WebAssembly and Pyodide.</li>
-<li><b>Why it matters:</b> It shifts relational data exploration directly to the client runtime, eliminating hosting costs and infrastructure complexity for simple data sharing.</li>
-<li><b>Hype check:</b> Genuine, proven technical architecture rather than marketing.</li>
-<li><b>Verdict:</b> Test</li>
-<li><b>Your angle:</b> Links to your product catalogue work for the print business website; learning to deploy interactive, serverless data tools via WebAssembly gives you an edge over candidates relying purely on paid cloud hosting.</li>
-<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></li>
+<li><b>What happened:</b> Simon Willison introduced Datasette Agent alongside datasette-llm version 0.2a0, bringing an AI assistant directly into Datasette to explore and analyze SQLite data via conversational tooling and CLI integrations.</li>
+<li><b>Why it matters:</b> It provides a lightweight, open-source method to connect language models directly to analytical database engines.</li>
+<li><b>Hype check:</b> Practical, grounded open-source development rather than marketing noise.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Directly connects to your background building SQLite and FastAPI backends, like your job card tracking pipeline, giving you an edge over candidates who rely only on heavy, generic orchestration frameworks.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) (Simon Willison)</a></li>
 </ul>
-<h3>DoorDash Breached via Automated AI Tools</h3>
+<h3>Cryptography Flaws Uncovered by AI Labs</h3>
 <ul>
-<li><b>What happened:</b> DoorDash suffered a cyberattack exposing customer address and contact data after attackers breached infrastructure using automated artificial intelligence tools.</li>
-<li><b>Why it matters:</b> Automated reconnaissance, credential stuffing, and perimeter fuzzing are accelerating, increasing pressure to secure APIs and customer data.</li>
-<li><b>Hype check:</b> Real security development with operational impact.</li>
-<li><b>Verdict:</b> Learn</li>
-<li><b>Your angle:</b> Relates to your database management and lead workflows; building awareness of defensive engineering, secure authentication, and rate limiting gives you an advantage over candidates who treat security as an afterthought.</li>
-<li><b>Source:</b> <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">DoorDash systems were hacked using ‘automated AI tools’</a></li>
+<li><b>What happened:</b> OpenAI and Anthropic issued a joint statement revealing mathematical weaknesses in the cryptographic foundations protecting online traffic, discovered while evaluating unreleased models.</li>
+<li><b>Why it matters:</b> It highlights genuine theoretical research with broad implications, though existing post-quantum NIST standards remain unaffected and present no immediate operational threat.</li>
+<li><b>Hype check:</b> Genuine research, but poses no immediate danger to existing systems.</li>
+<li><b>Verdict:</b> Ignore (for day-to-day work).</li>
+<li><b>Your angle:</b> No direct link to your current automation or pipeline builds; keep focus on production fundamentals.</li>
+<li><b>Source:</b> <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">Joint statement from OpenAI and Anthropic on recent advances in cryptography (OpenAI)</a></li>
 </ul>
-<h3>Hugging Face Announces Ash Edge AI Model</h3>
+<h3>YouTube Cuts Subscription Payouts for Fully AI Tracks</h3>
 <ul>
-<li><b>What happened:</b> Hugging Face announced Ash, a physical artificial intelligence model built specifically for low-power edge computing environments.</li>
-<li><b>Why it matters:</b> Small-footprint AI models on edge hardware are increasingly central for automated physical workflows without reliance on expensive cloud calls.</li>
-<li><b>Hype check:</b> Leans toward early marketing due to limited architectural details provided, but the concept is worth watching.</li>
-<li><b>Verdict:</b> Learn</li>
-<li><b>Your angle:</b> Connects to your job card print automation system; understanding edge models aids in designing vision and extraction pipelines that minimize cloud costs.</li>
-<li><b>Source:</b> <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash: a leading Physical AI model built for the edge</a></li>
-</ul>
-<h3>OpenAI Annualized Revenue Nears $50B</h3>
-<ul>
-<li><b>What happened:</b> OpenAI reached an annualized revenue hovering around $50B, though quarterly revenue reportedly plateaued amid billing issues with two frontier models.</li>
-<li><b>Why it matters:</b> Reflects the massive commercial scale and infrastructure monetization challenges of frontier AI providers.</li>
-<li><b>Hype check:</b> Real financial reporting.</li>
-<li><b>Verdict:</b> Ignore</li>
-<li><b>Your angle:</b> None; no direct link to your technical background.</li>
-<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly hovers at $50B</a></li>
+<li><b>What happened:</b> YouTube is barring fully synthetic, AI-generated music tracks from claiming revenue shares from its subscription payout pools.</li>
+<li><b>Why it matters:</b> Represents a concrete commercial policy shift protecting revenue pools for traditional human creators while leaving tracks monetized via other means intact.</li>
+<li><b>Hype check:</b> A real, enforced commercial platform policy change.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Reinforces boundaries you follow in projects like Claude2InDesign: the highest commercial value of AI lies in automating business workflows and back-office data rather than publishing raw consumer assets.</li>
+<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (TechCrunch AI)</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li>Resilient external CRM data enrichment using retry queues and schema validation.</li>
-<li>Solves dropped customer leads and unhandled external API failures caused by rate limits or invalid inputs.</li>
-<li>Free to try locally using SQLite and standard Python libraries with Pydantic.</li>
-<li>Gains skills in reliable unattended workflows, data contracts, and fault-tolerant business integrations.</li>
+<li><b>What it is:</b> Automated SQLite schema reflection and natural language query service using Python, FastAPI, and dynamic schema inspection for an open model.</li>
+<li><b>Problem it solves:</b> Enables non-technical staff to inspect operational data without risking database corruption or needing heavy external agent packages.</li>
+<li><b>Free to try:</b> Yes, entirely free to build locally.</li>
+<li><b>Skill gained:</b> Metadata inspection, prompt structuring, and constrained, safe SQL execution.</li>
 </ul>
-<h2>Learning Moment: CRM and Data Enrichment Integration Patterns</h2>
+<h2>Learning Moment: System Design Basics for Junior Interviews</h2>
 <ul>
-<li>Ingests partial, dirty operational records, queries authoritative external sources, and updates central CRM storage with standardized, enriched data.</li>
-<li>Requires idempotency to prevent duplicate entries and repeated billing on retries.</li>
-<li>Demands local caching and rate limiting to avoid redundant, costly external lookups.</li>
-<li>Needs schema fallbacks to record partial data, fail safely, and route unexpected inputs to human review without crashing the ingestion queue.</li>
-<li><b>Example:</b> An automated trade onboarding script intercepts a submission with a generic company email and abbreviated name, extracts the domain, queries a registry API for trading name and credit status, and updates the CRM record with verified tags.</li>
+<li>Junior system design focuses on translating business requirements into sensible components and safe data flow, not distributed caching at massive scale.</li>
+<li>Core framework follows four steps: clarifying requirements, defining data models and storage, sketching API and pipeline boundaries, and discussing failure modes.</li>
+<li>Key principle is decoupling: avoid blocking user interfaces with slow external model calls, capture initial state before processing, and isolate failures.</li>
+<li><b>Example:</b> In an asynchronous job card intake system, a FastAPI gateway accepts an image upload, saves it to storage, writes a pending record to SQLite or PostgreSQL, and immediately returns a tracking ID to the user; an asynchronous worker then picks up the task, queries the vision model with retries, validates data, updates the database, and notifies the Fiery print queue.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Frame your Redo Print and Design trade data and e-commerce analytics work on your CV as an automated business pipeline rather than administrative data cleaning.</li>
-<li>Detail the business input, technical tools (such as Python and pandas), architectural choices, and operational outcomes (time saved and edge cases handled) to showcase commercial readiness.</li>
+<li>Frame your job card print automation as an end-to-end system design case study for portfolios and interviews, emphasizing business constraints (zero budget, non-technical physical floor staff, fragile hardware).</li>
+<li>Document your architectural decisions (separating image intake from print dispatch, handling model hallucinations, and ensuring state persistence) alongside a GitHub architecture diagram to demonstrate software engineering rigor.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Build a lightweight, fault-tolerant Python enrichment script that extracts domains from raw customer records, enriches them, validates them against a schema, and saves the output.</p>
+<p>Sketch a one-page text-based system architecture diagram for an automated document processing service in a markdown file in under thirty minutes.</p>
 <ul>
-<li>☐ Parse a list of raw customer dictionaries containing email addresses and missing fields using standard string parsing to extract the domain.</li>
-<li>☐ Simulate an external data enrichment lookup that adds company size and verified status attributes.</li>
-<li>☐ Validate the resulting enriched dictionary using a Pydantic model.</li>
-<li>☐ Append the validated records to a local JSON lines file.</li>
+<li>☐ Define the intake API</li>
+<li>☐ Define the asynchronous queue or worker boundary</li>
+<li>☐ Define the structured database table schema</li>
+<li>☐ Define the dead-letter failure log</li>
 </ul>
