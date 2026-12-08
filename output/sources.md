@@ -1,11 +1,14 @@
-# Sources for 2026-12-07 (full)
+# Sources for 2026-12-08 (full)
 
-Learning concept: Explaining a project in an interview using STAR
+Learning concept: Webhooks versus polling, and when each is right
 
-- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) (Simon Willison, 07 Dec 05:33 UTC)
-- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) (TechCrunch AI, 06 Dec 21:42 UTC)
-- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) (Simon Willison, 06 Dec 21:40 UTC)
-- [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/) (TechCrunch AI, 06 Dec 21:03 UTC)
-- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/) (TechCrunch AI, 06 Dec 20:29 UTC)
-- [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) (The Verge AI, 06 Dec 14:11 UTC)
-- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) (The Verge AI, 06 Dec 11:21 UTC)
+- [New York Times sues Elon Musk’s SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright) (The Verge AI, 08 Dec 06:35 UTC)
+- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/) (TechCrunch AI, 08 Dec 11:00 UTC)
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) (Hugging Face, 08 Dec 00:00 UTC)
+- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) (Simon Willison, 07 Dec 23:57 UTC)
+- [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/) (TechCrunch AI, 07 Dec 23:21 UTC)
+- [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) (Simon Willison, 07 Dec 21:46 UTC)
+- [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch AI, 07 Dec 21:23 UTC)
+- [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect) (The Verge AI, 07 Dec 13:26 UTC)
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) (GitHub Blog, 07 Dec 16:54 UTC)
+- [Welcome to the age of AI paranoia](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia) (The Verge AI, 07 Dec 07:30 UTC)
