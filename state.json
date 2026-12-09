@@ -1,20 +1,6 @@
 {
- "curriculum_index": 61,
+ "curriculum_index": 62,
  "seen": [
-  "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-  "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
-  "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/",
-  "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-  "https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift/",
-  "https://techcrunch.com/2026/11/01/ai-can-make-tech-ceos-lives-easier-what-about-everyone-else/",
-  "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
-  "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
-  "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/",
-  "https://simonwillison.net/2026/Nov/3/october-newsletter/",
-  "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/",
-  "https://techcrunch.com/2026/11/02/apple-may-try-to-increase-revenue-by-doing-something-with-third-party-ai-apps/",
-  "https://huggingface.co/blog/transformers-mic",
-  "https://simonwillison.net/2026/Nov/2/llm/",
   "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
   "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
   "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
@@ -400,10 +386,23 @@
   "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
   "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
   "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+  "https://simonwillison.net/2026/Dec/9/datasette/",
+  "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+  "https://huggingface.co/blog/recall-eval",
+  "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "https://huggingface.co/blog/allenai/specter3",
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "https://openai.com/index/vulnerability-response-with-ai"
  ],
  "missions": [
-  "Write a Python script using sqlite3 that enables Write-Ahead Logging mode via pragma commands and validates the setting with a test transaction.",
   "Write a Python script using Pydantic to define and validate a typed print specification schema from raw dictionary input.",
   "Write a Python script to chunk text with metadata for RAG ingestion.",
   "Write a Python script using sentence-transformers to calculate cosine similarity between two related print job strings and one unrelated string.",
@@ -432,10 +431,10 @@
   "Write a Python script using Pydantic to enrich raw lead dictionaries with domain metadata and append validated records to a local JSON lines file.",
   "Sketch a one-page text system architecture diagram defining an intake API, background worker, database schema, and failure log.",
   "Write a four paragraph STAR framework summary for your job card print automation project.",
-  "Write a FastAPI endpoint validating incoming JSON webhook payloads with Pydantic and storing valid records in SQLite."
+  "Write a FastAPI endpoint validating incoming JSON webhook payloads with Pydantic and storing valid records in SQLite.",
+  "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema."
  ],
  "opportunities": [
-  "Concurrency handling with SQLite Write-Ahead Logging",
   "SQLite generated columns for pipeline ingestion",
   "Local vector retrieval pipeline for business documents",
   "Automated local environment secret audit script",
@@ -464,6 +463,7 @@
   "Resilient CRM webhook data enrichment pipeline",
   "Automated SQLite schema reflection query endpoint",
   "Sandboxed SQLite interactive database applications",
-  "Webhook payload listener and database logger"
+  "Webhook payload listener and database logger",
+  "Scoped SQLite automation using tokenised APIs"
  ]
 }
