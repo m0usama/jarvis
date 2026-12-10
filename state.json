@@ -1,20 +1,6 @@
 {
- "curriculum_index": 62,
+ "curriculum_index": 63,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
-  "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-  "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-  "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-  "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-  "https://openai.com/index/scaling-git-at-openai",
-  "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures",
-  "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
-  "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-  "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
-  "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
-  "https://www.theverge.com/tech/1025745/fake-jeff-bezos-hair-replacement-photos-debunk",
-  "https://huggingface.co/blog/allenai/statebench",
-  "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
   "https://huggingface.co/blog/ibm-research/palette-deck-building",
   "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
   "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
@@ -400,10 +386,23 @@
   "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
   "https://huggingface.co/blog/allenai/specter3",
   "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-  "https://openai.com/index/vulnerability-response-with-ai"
+  "https://openai.com/index/vulnerability-response-with-ai",
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+  "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+  "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "https://openai.com/index/investing-in-san-francisco-housing",
+  "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+  "https://openai.com/index/honoring-human-rights-defenders",
+  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "https://huggingface.co/blog/qvac/transcribepsy2",
+  "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "https://simonwillison.net/2026/Dec/10/donate/",
+  "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+  "https://huggingface.co/blog/phonon-15-languages"
  ],
  "missions": [
-  "Write a Python script using Pydantic to define and validate a typed print specification schema from raw dictionary input.",
   "Write a Python script to chunk text with metadata for RAG ingestion.",
   "Write a Python script using sentence-transformers to calculate cosine similarity between two related print job strings and one unrelated string.",
   "Write a Python script comparing fixed-size and sentence-aware text chunking.",
@@ -432,10 +431,10 @@
   "Sketch a one-page text system architecture diagram defining an intake API, background worker, database schema, and failure log.",
   "Write a four paragraph STAR framework summary for your job card print automation project.",
   "Write a FastAPI endpoint validating incoming JSON webhook payloads with Pydantic and storing valid records in SQLite.",
-  "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema."
+  "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema.",
+  "Write a Python script using Pydantic to validate messy input dictionaries and log validation errors."
  ],
  "opportunities": [
-  "SQLite generated columns for pipeline ingestion",
   "Local vector retrieval pipeline for business documents",
   "Automated local environment secret audit script",
   "Deterministic dry-run payload validation middleware",
@@ -464,6 +463,7 @@
   "Automated SQLite schema reflection query endpoint",
   "Sandboxed SQLite interactive database applications",
   "Webhook payload listener and database logger",
-  "Scoped SQLite automation using tokenised APIs"
+  "Scoped SQLite automation using tokenised APIs",
+  "Multi-platform webhook intake router architecture"
  ]
 }
