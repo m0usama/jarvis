@@ -1,20 +1,6 @@
 {
- "curriculum_index": 63,
+ "curriculum_index": 64,
  "seen": [
-  "https://huggingface.co/blog/ibm-research/palette-deck-building",
-  "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-  "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
-  "https://github.blog/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/",
-  "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-  "https://openai.com/index/cisco-cyber",
-  "https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage/",
-  "https://techcrunch.com/2026/11/04/after-the-midterms-a-bigger-clash-over-data-centers-could-be-coming/",
-  "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
-  "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers",
-  "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-  "https://www.theverge.com/ai-artificial-intelligence/1026878/not-even-good-at-being-rich",
-  "https://arstechnica.com/information-technology/2026/11/vmware-releases-vsphere-express-for-virtualization-on-up-to-128-cores/",
-  "https://www.theverge.com/tech/1026787/att-gemini-for-home-connected-life-security-system",
   "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
   "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
   "https://simonwillison.net/2026/Nov/4/datasette-llm/",
@@ -400,10 +386,23 @@
   "https://simonwillison.net/2026/Dec/10/claude-model-4/",
   "https://simonwillison.net/2026/Dec/10/donate/",
   "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-  "https://huggingface.co/blog/phonon-15-languages"
+  "https://huggingface.co/blog/phonon-15-languages",
+  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+  "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+  "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "https://huggingface.co/blog/training-swarms-part-2",
+  "https://huggingface.co/blog/hf-s3ream",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
  ],
  "missions": [
-  "Write a Python script to chunk text with metadata for RAG ingestion.",
   "Write a Python script using sentence-transformers to calculate cosine similarity between two related print job strings and one unrelated string.",
   "Write a Python script comparing fixed-size and sentence-aware text chunking.",
   "Write a Python JSON-RPC tool responder script.",
@@ -432,10 +431,10 @@
   "Write a four paragraph STAR framework summary for your job card print automation project.",
   "Write a FastAPI endpoint validating incoming JSON webhook payloads with Pydantic and storing valid records in SQLite.",
   "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema.",
-  "Write a Python script using Pydantic to validate messy input dictionaries and log validation errors."
+  "Write a Python script using Pydantic to validate messy input dictionaries and log validation errors.",
+  "Write a Python script that calculates vector similarity against mock text chunks to assemble a grounded prompt."
  ],
  "opportunities": [
-  "Local vector retrieval pipeline for business documents",
   "Automated local environment secret audit script",
   "Deterministic dry-run payload validation middleware",
   "OpenAPI to agent function schema generator",
@@ -464,6 +463,7 @@
   "Sandboxed SQLite interactive database applications",
   "Webhook payload listener and database logger",
   "Scoped SQLite automation using tokenised APIs",
-  "Multi-platform webhook intake router architecture"
+  "Multi-platform webhook intake router architecture",
+  "Automated continuous integration SQLite schema migration checks"
  ]
 }
