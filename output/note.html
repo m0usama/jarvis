@@ -1,67 +1,59 @@
-<h1>Morning Brief: Friday 11 December 2026</h1>
+<h1>Morning Brief: Saturday 12 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Critical Vulnerabilities in orjson</h3>
+<h3>OpenAI Announces GPT-6.3 Astra</h3>
 <ul>
-<li><b>What happened</b>: Trail of Bits found unpatched critical vulnerabilities in orjson affecting untrusted JSON input processing, with no coordinated patch release available from the maintainer.</li>
-<li><b>Why it matters</b>: The library is widely used across the Python ecosystem and FastAPI microservices for high-performance JSON serialization; unvalidated inputs present injection and crash risks.</li>
-<li><b>Hype check</b>: An urgent operational reality check rather than marketing hype.</li>
-<li><b>Verdict</b>: Learn and audit immediately.</li>
-<li><b>Your angle</b>: Relevant if used in your FastAPI microservices (such as incoming webhook endpoints or Project Jarvis pipeline); knowing when to fall back to the standard library `json` module demonstrates senior defensive engineering discipline.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a></li>
+<li><b>What happened:</b> OpenAI released GPT-6.3 Astra, featuring native audio and video understanding without converting media to frames or transcripts, along with top terminal command benchmark scores at a tenth of previous costs.</li>
+<li><b>Why it matters:</b> Native terminal performance and lower API costs lower the barrier for building agentic tools and running continuous scheduled background automation.</li>
+<li><b>Hype check:</b> Significant development confirmed by multiple sources, delivering real benchmark and cost improvements.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Directly benefits your Project Jarvis pipeline and automated print job workflows, while providing an edge in presenting scalable architectures to employers.</li>
+<li><b>Source:</b> <a href="https://openai.com/index/introducing-gpt-6-3-astra">Introducing GPT‑6.3 Astra</a></li>
 </ul>
-<h3>Mozilla Finds 146 Firefox Bugs Using GPT-6 Cyber</h3>
+<h3>Simon Willison Updates Datasette GraphQL Plugin</h3>
 <ul>
-<li><b>What happened</b>: Mozilla used GPT-6 Cyber over three weeks to discover 146 software bugs in Firefox, with human engineers reviewing all findings and fixes.</li>
-<li><b>Why it matters</b>: Marks a genuine industry shift toward AI-assisted static analysis and automated code review in mature production workflows.</li>
-<li><b>Hype check</b>: Genuine operational shift, despite frontier model marketing value and brand alignment.</li>
-<li><b>Verdict</b>: Learn.</li>
-<li><b>Your angle</b>: Connects to your AI-assisted development and QA work on Claude2InDesign; integrating model-assisted vulnerability and bug discovery into continuous integration showcases disciplined pipeline engineering.</li>
-<li><b>Source</b>: <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></li>
+<li><b>What happened:</b> Simon Willison updated datasette-graphql, adding GraphQL capabilities to Datasette-managed SQLite databases and integration with Datasette Agent to compose queries.</li>
+<li><b>Why it matters:</b> Exposing backend SQLite schemas via structured GraphQL provides a significantly cleaner interface than standard SQL queries.</li>
+<li><b>Hype check:</b> A practical, working software release.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Ties directly to your Redo Print trade catalogue work and database restructuring experience, giving you an edge over graduates limited to basic SQL.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0</a></li>
 </ul>
-<h3>sqlite-utils 4.3 Adds Declarative Database Migrations</h3>
+<h3>Google SynthID Detector Adds C2PA Support</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison released sqlite-utils version 4.3, introducing formal database migrations and command-line tools to repeatably apply schema changes from the terminal.</li>
-<li><b>Why it matters</b>: Provides a structured way to manage SQLite schema updates programmatically without manual database interventions or data loss.</li>
-<li><b>Hype check</b>: Practical, grounded developer tooling with zero marketing spin.</li>
-<li><b>Verdict</b>: Test.</li>
-<li><b>Your angle</b>: Direct fit for your data engineering and the job card automation pipeline where SQLite stores print state, demonstrating production polish over treating SQLite as a throwaway flat file.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">sqlite-utils 4.3</a></li>
-</ul>
-<h3>Google DeepMind Unveils Grid Congestion Algorithms</h3>
-<ul>
-<li><b>What happened</b>: Google DeepMind announced CANOS-PST and CANOS-Switch to relieve electrical power grid congestion in milliseconds.</li>
-<li><b>Why it matters</b>: Solves large-scale electrical infrastructure bottlenecks using advanced algorithmic systems.</li>
-<li><b>Hype check</b>: Solid technical achievement within specialized operational electrical engineering.</li>
-<li><b>Verdict</b>: Ignore.</li>
-<li><b>Your angle</b>: Does not feed into your current focus on Python application engineering, data pipelines, or document automation.</li>
-<li><b>Source</b>: <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Easing power grid congestion</a></li>
+<li><b>What happened:</b> Google updated SynthID Detector to check both SynthID watermarks and open C2PA metadata to identify AI media and track edit history.</li>
+<li><b>Why it matters:</b> Provenance tracking is rapidly becoming a standard requirement in automated digital workflows.</li>
+<li><b>Hype check:</b> Real functional update adopting recognized industry metadata standards.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Connects to your print design automation (Claude to InDesign) by ensuring generated or ingested assets satisfy production and legal compliance.</li>
+<li><b>Source:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">Google’s SynthID Detector is checking for C2PA metadata now</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li>Automated schema migration verification workflow using sqlite-utils and GitHub Actions.</li>
-<li>Prevents breaking unattended pipelines (like job tracking or trade catalogue records) when column types or indices change.</li>
-<li>Free, open source, and lightweight.</li>
-<li>Maintaining database schema integrity automatically across versions within continuous integration.</li>
+<li><b>What it is:</b> Automated GraphQL API layer over local SQLite databases using Datasette.</li>
+<li><b>Problem it solves:</b> Eliminates manual SQL query writing and REST boilerplate for rapid API prototyping and internal data retrieval.</li>
+<li><b>Free to try:</b> Yes, completely free and open source.</li>
+<li><b>Skill gained:</b> Modern API architecture and backend data orchestration.</li>
 </ul>
-<h2>Learning Moment: Retrieval-Augmented Generation (RAG)</h2>
+<h2>Learning Moment: Embeddings and Vector Databases</h2>
 <ul>
-<li>Solves the problem of frontier models lacking internal business data and having limited, costly context windows by fetching external text at runtime.</li>
-<li>Operates in two phases: ingestion (chunking raw documents, generating vector embeddings, and storing them with metadata) and retrieval (embedding a query, running similarity search, and assembling a grounded prompt).</li>
-<li>Robust engineering mitigates naive RAG failures (poor chunk boundaries or irrelevant retrievals) via metadata filtering (e.g., scoping by account or date) and reranking models.</li>
-<li><b>Example:</b> Ingesting business documents into chunked vector coordinates, matching a user query via mathematical similarity search, filtering by client account metadata, reranking the chunks, and passing them into a prompt instructing the model to answer strictly from the retrieved text.</li>
+<li>An embedding converts text or media into a list of floating-point numbers (a vector) where semantic meaning determines proximity in vector space.</li>
+<li>Enables intent-based search rather than relying on exact keyword matches.</li>
+<li>Vector databases store millions of these arrays and calculate similarity (such as cosine distance) in milliseconds.</li>
+<li>Powers Retrieval-Augmented Generation (RAG) to query knowledge bases and product catalogues without context limit or token cost penalties.</li>
+<li><b>Example:</b> The sentence "printing customer menu design" and the phrase "restaurant print layout" yield very similar vector representations despite sharing few identical words.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Restructure the narrative of your Job Card Print Automation project on your CV and GitHub portfolio around production stability and operational impact rather than basic tool lists.</li>
-<li>Emphasize OCR uncertainty handling via structured validation, headless physical print queue interfacing, image archiving in version two, and live Google Sheets syncing under a zero-licence-cost architecture.</li>
+<li>Frame your Redo Print placement work (job card automation, Claude to InDesign) around real business outcomes, handling failure cases, and eliminating manual staff intervention.</li>
+<li>Highlight production awareness on your CV and GitHub to stand out from graduate applicants relying on artificial dataset projects.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Write a standalone Python script in 15 to 20 minutes that performs the retrieval half of a basic RAG flow in pure Python.</p>
+<p>Build a basic Python script to calculate and print the cosine similarity between two static floating-point vectors representing text embeddings.</p>
 <ul>
-<li>☐ Define an in-memory list of four dictionary chunks containing text and simple metadata.</li>
-<li>☐ Calculate cosine similarity between a mocked query vector and pre-defined vector lists using standard library math or basic pandas operations.</li>
-<li>☐ Sort and select the top two results based on similarity score.</li>
-<li>☐ Format the selected chunks into an assembled prompt string ready for an inference call.</li>
+<li>☐ Set up a Python script importing numpy, pandas, or a math helper</li>
+<li>☐ Define two static floating-point vectors representing text embeddings</li>
+<li>☐ Implement the cosine similarity calculation between the vectors</li>
+<li>☐ Print the calculated similarity score to the console</li>
 </ul>

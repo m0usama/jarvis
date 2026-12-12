@@ -1,16 +1,6 @@
 {
- "curriculum_index": 64,
+ "curriculum_index": 65,
  "seen": [
-  "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-  "https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/",
-  "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-  "https://openai.com/index/openai-to-acquire-pierre",
-  "https://openai.com/index/a-thousand-fewer-paths-to-root",
-  "https://openai.com/index/daybreak-red-aws-govcloud",
-  "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m/",
-  "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-  "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-  "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
   "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
   "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
   "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
@@ -400,10 +390,19 @@
   "https://huggingface.co/blog/hf-s3ream",
   "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
   "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-  "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+  "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+  "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+  "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  "https://openai.com/index/introducing-gpt-6-3-astra",
+  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
  ],
  "missions": [
-  "Write a Python script using sentence-transformers to calculate cosine similarity between two related print job strings and one unrelated string.",
   "Write a Python script comparing fixed-size and sentence-aware text chunking.",
   "Write a Python JSON-RPC tool responder script.",
   "Write a Python script implementing a plan act observe loop with step logging.",
@@ -432,10 +431,10 @@
   "Write a FastAPI endpoint validating incoming JSON webhook payloads with Pydantic and storing valid records in SQLite.",
   "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema.",
   "Write a Python script using Pydantic to validate messy input dictionaries and log validation errors.",
-  "Write a Python script that calculates vector similarity against mock text chunks to assemble a grounded prompt."
+  "Write a Python script that calculates vector similarity against mock text chunks to assemble a grounded prompt.",
+  "Write a Python script calculating cosine similarity between two static floating-point vectors and printing the result."
  ],
  "opportunities": [
-  "Automated local environment secret audit script",
   "Deterministic dry-run payload validation middleware",
   "OpenAPI to agent function schema generator",
   "Local agent execution logging with JSON lines",
@@ -464,6 +463,7 @@
   "Webhook payload listener and database logger",
   "Scoped SQLite automation using tokenised APIs",
   "Multi-platform webhook intake router architecture",
-  "Automated continuous integration SQLite schema migration checks"
+  "Automated continuous integration SQLite schema migration checks",
+  "GraphQL API generation over local SQLite"
  ]
 }
