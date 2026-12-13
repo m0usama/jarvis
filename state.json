@@ -1,13 +1,6 @@
 {
- "curriculum_index": 65,
+ "curriculum_index": 66,
  "seen": [
-  "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-  "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-  "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-  "https://openai.com/index/cultfit-builds-with-codex",
-  "https://techcrunch.com/2026/11/05/meta-says-us-users-can-now-video-chat-with-their-muse-ai-avatar/",
-  "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-  "https://simonwillison.net/2026/Nov/5/paul-ford/",
   "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
   "https://openai.com/index/australian-universities-ai-native-graduates",
   "https://github.blog/open-source/maintainers/accessibility-statements-now-have-a-home-on-github/",
@@ -400,10 +393,16 @@
   "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
   "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
   "https://openai.com/index/introducing-gpt-6-3-astra",
-  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
  ],
  "missions": [
-  "Write a Python script comparing fixed-size and sentence-aware text chunking.",
   "Write a Python JSON-RPC tool responder script.",
   "Write a Python script implementing a plan act observe loop with step logging.",
   "Write a Python script that calculates field-level exact match accuracy and missing key rates by comparing simulated model extraction outputs against a ground-truth dictionary.",
@@ -432,10 +431,10 @@
   "Write a Python script that validates a simulated LLM tool call payload against a defined Pydantic schema.",
   "Write a Python script using Pydantic to validate messy input dictionaries and log validation errors.",
   "Write a Python script that calculates vector similarity against mock text chunks to assemble a grounded prompt.",
-  "Write a Python script calculating cosine similarity between two static floating-point vectors and printing the result."
+  "Write a Python script calculating cosine similarity between two static floating-point vectors and printing the result.",
+  "Write a Python script that splits a text file into overlapping word-based chunks."
  ],
  "opportunities": [
-  "Deterministic dry-run payload validation middleware",
   "OpenAPI to agent function schema generator",
   "Local agent execution logging with JSON lines",
   "Automated regression evaluation for extraction pipelines",
@@ -464,6 +463,7 @@
   "Scoped SQLite automation using tokenised APIs",
   "Multi-platform webhook intake router architecture",
   "Automated continuous integration SQLite schema migration checks",
-  "GraphQL API generation over local SQLite"
+  "GraphQL API generation over local SQLite",
+  "Local sqlite dashboard publishing with Datasette"
  ]
 }

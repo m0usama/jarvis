@@ -1,16 +1,11 @@
-# Sources for 2026-12-12 (full)
+# Sources for 2026-12-13 (full)
 
-Learning concept: Embeddings and vector databases
+Learning concept: Chunking strategies and why retrieval fails
 
-- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) (The Verge AI, 12 Dec 07:00 UTC)
-- [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) (TechCrunch AI, 12 Dec 00:11 UTC)
-- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) (Simon Willison, 11 Dec 23:52 UTC)
-- [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) (The Verge AI, 11 Dec 18:13 UTC)
-- [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) (Simon Willison, 11 Dec 22:30 UTC)
-- [VMware now requires “entitlement-verified logins” to access support articles](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/) (Ars Technica, 11 Dec 21:21 UTC)
-- [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) (Simon Willison, 11 Dec 21:16 UTC)
-- [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) (TechCrunch AI, 11 Dec 20:57 UTC)
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) (OpenAI, 11 Dec 19:00 UTC)
-- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) (The Verge AI, 11 Dec 14:00 UTC)
-
-Feeds that failed: Google DeepMind
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) (TechCrunch AI, 13 Dec 15:00 UTC)
+- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) (Simon Willison, 12 Dec 23:54 UTC)
+- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) (Simon Willison, 12 Dec 23:35 UTC)
+- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) (TechCrunch AI, 12 Dec 20:50 UTC)
+- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) (The Verge AI, 12 Dec 14:13 UTC)
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch AI, 12 Dec 18:00 UTC)
+- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) (The Verge AI, 12 Dec 12:24 UTC)
