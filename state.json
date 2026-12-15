@@ -1,20 +1,6 @@
 {
- "curriculum_index": 67,
+ "curriculum_index": 68,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-  "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-  "https://simonwillison.net/2026/Nov/6/nilay-patel/",
-  "https://huggingface.co/blog/allenai/toyblocks",
-  "https://openai.com/index/partnering-with-hacktron",
-  "https://simonwillison.net/2026/Nov/7/link-rel-next/",
-  "https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/",
-  "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
-  "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-  "https://www.theverge.com/ai-artificial-intelligence/1029483/nvidia-ai-chips-china-blacklist-government",
-  "https://www.theverge.com/podcast/1029038/ai-cybersecurity-hackers-data-breach-dark-age-alex-stamos",
-  "https://techcrunch.com/2026/11/08/is-jensen-huangs-job-on-the-line-yales-jeffrey-sonnenfeld-estimates-its-about-a-50-50/",
-  "https://simonwillison.net/2026/Nov/9/hn-50421091/",
-  "https://simonwillison.net/2026/Nov/9/details-summary/",
   "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
   "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/",
   "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
@@ -400,10 +386,23 @@
   "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "https://openai.com/index/the-judgement-bubble",
+  "https://openai.com/index/dynamic-weird-machine-programming",
+  "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
  ],
  "missions": [
-  "Write a Python script implementing a plan act observe loop with step logging.",
   "Write a Python script that calculates field-level exact match accuracy and missing key rates by comparing simulated model extraction outputs against a ground-truth dictionary.",
   "Write a Python script using asyncio and httpx to fetch multiple URL status codes concurrently.",
   "Write a simple Python SQLite backup script",
@@ -432,10 +431,10 @@
   "Write a Python script that calculates vector similarity against mock text chunks to assemble a grounded prompt.",
   "Write a Python script calculating cosine similarity between two static floating-point vectors and printing the result.",
   "Write a Python script that splits a text file into overlapping word-based chunks.",
-  "Write a Python script that formats and validates a local document as a structured Model Context Protocol resource using Pydantic."
+  "Write a Python script that formats and validates a local document as a structured Model Context Protocol resource using Pydantic.",
+  "Write a Python script implementing a basic plan act observe agent loop with mock state updates."
  ],
  "opportunities": [
-  "Local agent execution logging with JSON lines",
   "Automated regression evaluation for extraction pipelines",
   "Asynchronous HTTP request orchestration with httpx",
   "Automated SQLite database backup script",
@@ -464,6 +463,7 @@
   "Automated continuous integration SQLite schema migration checks",
   "GraphQL API generation over local SQLite",
   "Local sqlite dashboard publishing with Datasette",
-  "Automated visual regression pipeline using headless browsers"
+  "Automated visual regression pipeline using headless browsers",
+  "Automated AI agent startup configuration validator pipeline"
  ]
 }
