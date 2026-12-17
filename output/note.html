@@ -1,69 +1,59 @@
-<h1>Morning Brief: Wednesday 16 December 2026</h1>
+<h1>Morning Brief: Thursday 17 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Meesho uses AI to clear low-risk pull requests</h3>
+<h3>Datasette Enrichments 0.7a0 Released</h3>
 <ul>
-<li><b>What happened</b>: Meesho deployed an internal system using OpenAI models and the Codex SDK to analyse PRs, detect bugs, auto-approve low-risk code, and route high-risk changes to engineers.</li>
-<li><b>Why it matters</b>: Demonstrates a production-grade pattern for evolving CI/CD pipelines beyond manual review bottlenecks.</li>
-<li><b>Hype check</b>: Real production deployment pattern rather than promotional hype.</li>
-<li><b>Verdict</b>: Learn.</li>
-<li><b>Your angle</b>: Connects to Project Jarvis workflows on GitHub Actions; shows how to build automated verification gates and triage into pipelines.</li>
-<li><b>Source</b>: <a href="https://openai.com/business/customer-stories/meesho-code-review-codex">OpenAI</a></li>
+<li><b>What happened:</b> Simon Willison announced datasette-enrichments 0.7a0, introducing native background enrichment across database tables, including agent-driven row transformations.</li>
+<li><b>Why it matters:</b> Provides structured databases with a native interface for asynchronous row-level operations like regex extraction or model prompting directly over existing tables.</li>
+<li><b>Hype check:</b> Practical development rather than marketing hype.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Connects to your work restructuring old marketplace listings into a clean web catalogue for Redo Print and Design; gives an edge over junior candidates who rely on fragile single-pass Python loops.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">datasette-enrichments 0.7a0 (Simon Willison)</a></li>
 </ul>
-<h3>Gemini brings free computer use to Mac</h3>
+<h3>OpenAI Advocates for Simpler AI Agents</h3>
 <ul>
-<li><b>What happened</b>: Google launched free computer use in its macOS Gemini desktop app to handle repetitive background tasks like extracting PDF specifications into spreadsheets.</li>
-<li><b>Why it matters</b>: Brings visual desktop agents directly to desktop operating systems with live previews.</li>
-<li><b>Hype check</b>: Practical release, but GUI automation remains inherently fragile compared to direct programmatic interfaces.</li>
-<li><b>Verdict</b>: Test.</li>
-<li><b>Your angle</b>: Links to Redo Print and Design job card automation and Claude to InDesign work, where backend scripts/FastAPI provide higher reliability than GUI automation.</li>
-<li><b>Source</b>: <a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free">The Verge AI</a></li>
+<li><b>What happened:</b> OpenAI shared perspectives via The Verge AI arguing that AI agents must become simpler and narrower in scope to reliably perform real-world operational tasks.</li>
+<li><b>Why it matters:</b> Reflects a practical realization driven by production failures rather than industry hype around complex autonomous loops.</li>
+<li><b>Hype check:</b> Practical realization based on production failures, moving past autonomous loop hype.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Mirrors your unattended job card print automation pipeline, where a simple vision model and background logger proved more robust than complex agent flows, highlighting your focus on reliability.</li>
+<li><b>Source:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview">OpenAI thinks AI agents need to get simpler (The Verge AI)</a></li>
 </ul>
-<h3>Python 3.16.0 alpha 3 introduces null-coalescing operator</h3>
+<h3>GitHub Guide on AI Evals</h3>
 <ul>
-<li><b>What happened</b>: Python Insider released Python 3.16.0 alpha 3, featuring the null-coalescing double question mark operator (`??`) for explicit fallbacks when values evaluate to `None`.</li>
-<li><b>Why it matters</b>: Standardises core language syntax for handling missing values and fallback logic.</li>
-<li><b>Hype check</b>: Foundational language update, but currently in alpha and will take time to reach stable production.</li>
-<li><b>Verdict</b>: Learn.</li>
-<li><b>Your angle</b>: Applies to daily Python work in data pipelines, CRM enrichment, and FastAPI validation schemas to write cleaner defensive code.</li>
-<li><b>Source</b>: <a href="https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/">Python Insider</a></li>
-</ul>
-<h3>Hugging Face covers tabular foundation models</h3>
-<ul>
-<li><b>What happened</b>: Hugging Face published an overview on training and adapting transformer architectures specifically for structured tabular data.</li>
-<li><b>Why it matters</b>: Explores research into domain-adapted foundation models for structured data.</li>
-<li><b>Hype check</b>: Research momentum is growing, but standard industry work remains dominated by scikit-learn, XGBoost, and pandas.</li>
-<li><b>Verdict</b>: Ignore for immediate project work, keep on the radar.</li>
-<li><b>Your angle</b>: Relates to e-commerce analytics and B2B trade data cleaning, where core scikit-learn and pandas pipelines currently deliver higher career returns.</li>
-<li><b>Source</b>: <a href="https://huggingface.co/blog/ibm-research/rad-tfm">Hugging Face</a></li>
+<li><b>What happened:</b> GitHub published a guide on applying evaluations to refine AI coding tools and internal systems using systematic testing.</li>
+<li><b>Why it matters:</b> Replaces informal prompting with repeatable engineering frameworks and structured test suites.</li>
+<li><b>Hype check:</b> Solid practical engineering story with direct software development utility.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Aligns with your goal of mastering AI evaluation and testing pipelines, distinguishing you from graduates who treat model outputs as untestable black boxes.</li>
+<li><b>Source:</b> <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/">How to use evals to make GitHub Copilot more effective (GitHub Blog)</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: Automated contract-testing script using Python standard libraries to validate external supplier feeds and webhook schemas.</li>
-<li><b>Problem it solves</b>: Prevents silent downstream pipeline failures and data corruption caused by unannounced third-party schema drops or alterations.</li>
-<li><b>Free to try</b>: Built entirely with Python standard libraries; no paid tools required.</li>
-<li><b>Skill gained</b>: Automation orchestration and defensive data engineering.</li>
+<li><b>What it is:</b> Automated local data enrichment pipeline using SQLite and Python.</li>
+<li><b>Problem it solves:</b> Fixes missing fields, irregular formatting, and unstandardized names in print production and e-commerce catalogue files or customer records.</li>
+<li><b>Free to try:</b> Yes, completely free using open-source Python and SQLite.</li>
+<li><b>Skill gained:</b> Hands-on data engineering, workflow orchestration, rate limiting, and failure tolerance.</li>
 </ul>
-<h2>Learning Moment: Evaluating LLM and Agent Outputs</h2>
+<h2>Learning Moment: Async Python with asyncio and httpx</h2>
 <ul>
-<li>Unlike deterministic traditional testing, probabilistic model outputs require systematic evaluation across accuracy, relevance, format compliance, and safety using repeatable test suites.</li>
-<li>Programmatic assertions enforce strict structural bounds, such as valid JSON schemas, string length limits, or required keys.</li>
-<li>Heuristic scoring applies deterministic metrics like string distance, regular expressions, or keyword verification against target outputs.</li>
-<li>Model-graded evaluation (LLM-as-a-judge) leverages an independent model to grade outputs against rubrics and ground truth for faithfulness and completeness.</li>
-<li><b>Example:</b> In the Claude to InDesign pipeline, running an evaluation suite of fifty sample client menus after prompt updates to automatically score paragraph style mapping and block deployment if format compliance drops below 98%.</li>
+<li>Standard synchronous network requests pause execution while waiting for remote server responses, causing scripts to sit idle during batch API calls.</li>
+<li>Async Python resolves this by letting code pause individual tasks during external waits so the CPU can execute other pending work.</li>
+<li>The `asyncio` module provides the managing event loop, while `httpx` offers an asynchronous HTTP client compatible with `async` and `await`.</li>
+<li>Essential pattern for scalable data pipelines, high-throughput FastAPI services, and non-blocking background webhooks.</li>
+<li><b>Example:</b> In synchronous code, fetching twenty job card image URLs sequentially at two seconds each takes forty seconds; using `httpx.AsyncClient` with `asyncio.gather` dispatches all twenty requests concurrently, completing the entire batch in a fraction of the time.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Frame the Claude to InDesign project in technical interviews as an automated compiler and layout pipeline rather than an assistant-assisted design task.</li>
-<li>Emphasise the architecture: translating unformatted text into deterministic InDesign documents, packaging typography, and running QA error-reporting loops back into the engine.</li>
+<li>Present physical-world automation achievements (such as your Redo Print and Design InDesign conversion or unattended job card systems) in a production-ready repository format on GitHub and in interviews.</li>
+<li>Document clear architecture diagrams, business problems solved, failure/state recovery handling, and clean environment configurations to stand out from candidates with purely academic coursework.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Write a Python script implementing a basic evaluation harness for structured text outputs in 15 to 20 minutes.</p>
+<p>Write a small Python script using asyncio and httpx that fetches data concurrently from three public API endpoints, handles timeouts, and logs execution time within fifteen to thirty minutes.</p>
 <ul>
-<li>☐ Define a ground truth dictionary representing an expected extracted business record (company name, address, total price).</li>
-<li>☐ Create a mock model output string to evaluate against the ground truth.</li>
-<li>☐ Write an assertion verifying that all required keys are present in the parsed output.</li>
-<li>☐ Write a check calculating a string similarity ratio between predicted and ground truth values.</li>
-<li>☐ Log a pass or fail status based on whether the extraction meets an acceptable accuracy threshold.</li>
+<li>☐ Set up a Python script importing `asyncio` and `httpx`.</li>
+<li>☐ Implement an asynchronous function to fetch data concurrently from three distinct public API endpoints using `asyncio.gather`.</li>
+<li>☐ Add network timeout handling to gracefully manage failed or slow responses.</li>
+<li>☐ Calculate and log the total elapsed execution time to the console.</li>
 </ul>
