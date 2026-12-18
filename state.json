@@ -1,20 +1,6 @@
 {
- "curriculum_index": 70,
+ "curriculum_index": 71,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-  "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-  "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai",
-  "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-  "https://deepmind.google/blog/introducing-alphaproof-code/",
-  "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-  "https://techcrunch.com/2026/11/11/who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors/",
-  "https://openai.com/index/gilbert-tobin-sam-nickless",
-  "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-  "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
-  "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-  "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-  "https://simonwillison.net/2026/Nov/11/aws-emulator/",
   "https://simonwillison.net/2026/Nov/11/tools-tags/",
   "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
   "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
@@ -400,10 +386,23 @@
   "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
   "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+  "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "https://openai.com/index/global-post-election-report"
  ],
  "missions": [
-  "Write a simple Python SQLite backup script",
   "Write and execute a minimal Python Dockerfile build locally.",
   "Write a minimal GitHub Actions workflow file that sets up Python and executes pytest on push.",
   "Write a Python script executing a two-step pipeline that validates prior task state via JSON.",
@@ -432,10 +431,10 @@
   "Write a Python script that formats and validates a local document as a structured Model Context Protocol resource using Pydantic.",
   "Write a Python script implementing a basic plan act observe agent loop with mock state updates.",
   "Write a Python script that evaluates a mock structured extraction against a ground truth dictionary using programmatic assertions.",
-  "Write an async Python script using asyncio and httpx to fetch three public API endpoints concurrently with timeout handling."
+  "Write an async Python script using asyncio and httpx to fetch three public API endpoints concurrently with timeout handling.",
+  "Write a Python retry loop with exponential backoff and an in-memory idempotency check."
  ],
  "opportunities": [
-  "Automated SQLite database backup script",
   "Containerized service health check implementation",
   "Memory-efficient streaming data export pipelines",
   "Lightweight local workflow state persistence pattern",
@@ -464,6 +463,7 @@
   "Automated visual regression pipeline using headless browsers",
   "Automated AI agent startup configuration validator pipeline",
   "Automated payload contract testing for vendor feeds",
-  "Asynchronous SQLite table enrichment pipeline worker"
+  "Asynchronous SQLite table enrichment pipeline worker",
+  "Automated Job State Reconciler Pipeline"
  ]
 }
