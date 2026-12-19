@@ -1,68 +1,70 @@
-<h1>Morning Brief: Friday 18 December 2026</h1>
+<h1>Morning Brief: Saturday 19 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>GitHub Copilot Fusion Model Orchestration</h3>
+<h3>OpenAI Details Architecture for Dynamic UI Rendering in ChatGPT</h3>
 <ul>
-<li><b>What happened</b>: GitHub published technical details on Copilot Fusion, explaining how the system selects underlying models, fine-tunes automated code reviews, builds automations, and controls inference costs.</li>
-<li><b>Why it matters</b>: Demonstrates standard production-grade model orchestration by routing simple tasks to cheaper models and complex reasoning to larger models to balance performance and spend.</li>
-<li><b>Hype check</b>: Represents a real architectural development rather than marketing hype.</li>
-<li><b>Verdict</b>: Learn.</li>
-<li><b>Your angle</b>: Connects directly to Project Jarvis and automated trade data enrichment pipelines by showing how to design routing rules and cost boundaries to build production-grade, cost-effective automations.</li>
-<li><b>Source</b>: <a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></li>
+<li><b>What happened</b>: OpenAI published an engineering breakdown on rendering dynamic, interactive UI components from model outputs using a structured response format, server-side compiler, client runtime, and platform-native renderers.</li>
+<li><b>Why it matters</b>: It addresses the unpredictable boundary between generative model outputs and client-side rendering by treating interface creation as a compiled, declarative system instead of raw markdown or arbitrary code.</li>
+<li><b>Hype check</b>: A practical engineering architecture solving real client-side model rendering challenges.</li>
+<li><b>Verdict</b>: Learn</li>
+<li><b>Your angle</b>: Directly applicable to Claude2InDesign, where generative model outputs are translated into rigid, native InDesign layouts; studying these schema and compilation patterns improves your parsing structures and structural error prevention.</li>
+<li><b>Source</b>: <a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT (OpenAI)</a></li>
 </ul>
-<h3>Molmo 3 Support Merged into vLLM</h3>
+<h3>Simon Willison Releases Datasette Open Data Ingestion Plugins</h3>
 <ul>
-<li><b>What happened</b>: Hugging Face announced support in the vLLM inference engine for Molmo 3, bringing native segmentation and text-free pointing capabilities.</li>
-<li><b>Why it matters</b>: Allows vision-language models to return precise spatial coordinates and segment visual regions without relying strictly on text descriptions.</li>
-<li><b>Hype check</b>: Solid engineering reality merged into a widely used production inference framework.</li>
-<li><b>Verdict</b>: Test.</li>
-<li><b>Your angle</b>: Directly applies to your job card print automation project to isolate tables, barcodes, and written fields on physical production forms with higher precision.</li>
-<li><b>Source</b>: <a href="https://huggingface.co/blog/allenai/molmo3-vllm">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></li>
+<li><b>What happened</b>: Simon Willison launched two open-source plugins—`datasette-import-from-url` and `datasette-open-data-search`—that let users search open data portals like Socrata and import remote CSV, TSV, and JSON feeds straight into local SQLite tables via URL.</li>
+<li><b>Why it matters</b>: Simplifies the process of fetching and storing external structured datasets into lightweight local databases.</li>
+<li><b>Hype check</b>: A grounded, practical software release for working with open web data.</li>
+<li><b>Verdict</b>: Test</li>
+<li><b>Your angle</b>: Relevant to your data pipeline work with product catalogues and trade feeds, demonstrating how to build pragmatic, rapid ingestion tools without complex infrastructure.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Search open data portals and import data into Datasette (Datasette Advent Day 18) (Simon Willison)</a></li>
 </ul>
-<h3>IBM Granite Switch 4.1.2</h3>
+<h3>Nine PBS Loses Access to 50TB of Data After Provider Outage</h3>
 <ul>
-<li><b>What happened</b>: Hugging Face released Granite Switch version 4.1.2, focusing on routing requests between frontier models and smaller open-weights models.</li>
-<li><b>Why it matters</b>: Uses a lightweight local router to intercept requests and choose whether to serve them using a small local model or delegate to a large frontier model, cutting latency and API expenses.</li>
-<li><b>Hype check</b>: A practical engineering strategy for optimizing latency and API spend.</li>
-<li><b>Verdict</b>: Test.</li>
-<li><b>Your angle</b>: Links to your Claude2InDesign engine, allowing you to reserve large models for structural styling and smaller local models for routine text extraction.</li>
-<li><b>Source</b>: <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</a></li>
+<li><b>What happened</b>: Nine PBS lost access to 50 terabytes of data after its cloud storage provider suddenly went dark, forcing the station to address single points of failure and backup strategies.</li>
+<li><b>Why it matters</b>: Serves as a real-world case study on the risks of vendor lock-in and the necessity of multi-tiered backup architectures.</li>
+<li><b>Hype check</b>: A clear operational example highlighting reliance risks on external service providers.</li>
+<li><b>Verdict</b>: Learn</li>
+<li><b>Your angle</b>: In your print job card automation work, relying on single external endpoints like Google Sheets creates risks; implementing automated local or secondary cold storage mirroring prevents single-provider operational failure.</li>
+<li><b>Source</b>: <a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/">PBS station learned “important lessons” after losing access to 50TB of data (Ars Technica)</a></li>
 </ul>
-<h3>Thinking Machines Real-Time Model Preview</h3>
+<h3>OpenAI Examines Human Verification Rates in Autonomous Agent Loops</h3>
 <ul>
-<li><b>What happened</b>: Thinking Machines launched a limited preview of its real-time AI model roughly seven months after its initial demonstration.</li>
-<li><b>Why it matters</b>: Marks the model's limited availability following a turbulent year, though architectural details are currently minimal.</li>
-<li><b>Hype check</b>: Lacks technical depth and details beyond confirming the preview is live.</li>
-<li><b>Verdict</b>: Ignore.</li>
-<li><b>Your angle</b>: No direct link to your current roadmap yet; monitor until benchmarks, documentation, and pricing are released.</li>
-<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/">Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</a></li>
+<li><b>What happened</b>: OpenAI published research analyzing human supervision over Codex agents in research settings, measuring how reliably reviewers catch flawed agent decisions versus trusting outputs.</li>
+<li><b>Why it matters</b>: Provides empirical insight into human supervisory failures within agentic workflows.</li>
+<li><b>Hype check</b>: A methodology-focused study analyzing practical oversight limits in automated agent environments.</li>
+<li><b>Verdict</b>: Learn</li>
+<li><b>Your angle</b>: Helps in designing human-in-the-loop verification layers for your CRM and trade automation setups to mitigate unmonitored agent drift.</li>
+<li><b>Source</b>: <a href="https://openai.com/index/human-oversight-of-ai-research">Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: An automated job state reconciler built with SQLite and standard Python background workers.</li>
-<li><b>Problem it solves</b>: Resolves orphaned jobs and hanging tasks in print production or CRM workflows caused by dropped packets or silently failed webhooks.</li>
-<li><b>Free to try</b>: Yes, completely free to implement using standard Python libraries and SQLite.</li>
-<li><b>Skill gained</b>: Builds practical experience in writing resilient background workers, state machines, and recovery systems.</li>
+<li><b>What it is</b>: Automated SQLite Remote Data Ingestion Worker</li>
+<li><b>Problem it solves</b>: Ingests, validates, and deduplicates remote vendor catalogues, price sheets, and public datasets without requiring heavyweight infrastructure</li>
+<li><b>Free to try</b>: Yes, built entirely using the Python standard library and SQLite</li>
+<li><b>Skill gained</b>: Robust HTTP header validation, streaming ingestion, database upserts, and defensive schema mapping</li>
 </ul>
-<h2>Learning Moment: Retries, Backoff, and Idempotency</h2>
+<h2>Learning Moment: Docker fundamentals for Python services</h2>
 <ul>
-<li>Transient network drops, rate limits, and server timeouts frequently stall automated pipelines if errors are left unhandled.</li>
-<li>Immediate retries can flood a struggling server, whereas exponential backoff doubles the wait time between failed attempts (plus random jitter) to give the server room to recover.</li>
-<li>Retrying timed-out requests risks duplicate execution, such as processing duplicate payments or printing duplicate job cards.</li>
-<li>Idempotency ensures an operation yields the exact same outcome whether executed once or multiple times, using unique database keys or API headers.</li>
-<li><b>Example:</b> Passing a unique idempotency key in an API request header allows a server to recognize a retried request after a network timeout and safely return the cached success response without repeating the work.</li>
+<li>Environment differences between local setups and production servers frequently lead to silent runtime failures.</li>
+<li>Docker packages an application, Python runtime, system dependencies, and configuration into a standardized, executable container image.</li>
+<li>A basic Python service `Dockerfile` consists of five primary instructions: `FROM` (base image), `WORKDIR` (container directory), `COPY`/`RUN` (install dependencies), `COPY` (source code), and `CMD` (startup command).</li>
+<li>Docker builds layer by layer, caching steps sequentially to ensure uniform execution across local machines, cloud servers, and on-premises environments.</li>
+<li>Containerization eliminates ambient dependency issues, enabling clear versioning, security scanning, and reliable CI/CD deployment pipelines.</li>
+<li><b>Example</b>: Writing a `Dockerfile` for a FastAPI OCR parser starting with `FROM python:3.11-slim`, installing `requirements.txt`, copying local code, and serving the app via `uvicorn`.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Refactor how you describe your job card print automation system on your CV and in interviews by emphasizing how the end-to-end architecture eliminated manual print room labor.</li>
-<li>Highlight how your Python pipeline parses metadata, interfaces directly with the Fiery print workflow without touching a graphical UI, and updates live tracking sheets to prevent data entry errors.</li>
+<li>Upgrade how you frame your job card print automation project by documenting it in a technical README as an end-to-end edge deployment rather than a local Python script.</li>
+<li>Emphasize how your system handles operational constraints, including physical shop-floor camera inputs, vision API parsing, headless Fiery print controller integration, low lighting edge cases, and zero-licence-cost architectural design.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Today's mission is to build a Python script implementing a retry loop with exponential backoff and an idempotency cache around an unreliable API call in roughly twenty minutes.</p>
+<p>Spend 20 minutes writing and verifying a minimal, production-ready Dockerfile for a Python service.</p>
 <ul>
-<li>☐ Define a mock Python function simulating an unreliable API call with random network failures.</li>
-<li>☐ Wrap the function call in a retry loop using exponential backoff capped at three retry attempts.</li>
-<li>☐ Create an in-memory dictionary or set to serve as an idempotency cache.</li>
-<li>☐ Ensure subsequent calls using a previously successful job identifier safely return the cached result without re-executing the operation.</li>
+<li>☐ Create a clean directory containing a dummy `main.py` and a basic `requirements.txt` file.</li>
+<li>☐ Draft a Dockerfile using a slim Python base image (e.g., `python:3.11-slim`) and set the container working directory.</li>
+<li>☐ Add instructions to copy `requirements.txt` and install dependencies using `--no-cache-dir` to optimize layer caching.</li>
+<li>☐ Copy the remaining source files into the container image and define the executable `CMD` array.</li>
+<li>☐ Review the line-by-line syntax of your completed Dockerfile to confirm understanding of each instruction.</li>
 </ul>

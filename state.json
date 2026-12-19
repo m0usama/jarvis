@@ -1,20 +1,6 @@
 {
- "curriculum_index": 71,
+ "curriculum_index": 72,
  "seen": [
-  "https://simonwillison.net/2026/Nov/11/tools-tags/",
-  "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-  "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-  "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
-  "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-  "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-  "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
-  "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-  "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-  "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "https://openai.com/business/customer-stories/amplitude",
-  "https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-  "https://www.theverge.com/ai-artificial-intelligence/1032126/alex-baby-you-were-recorded-on-video",
   "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
   "https://openai.com/business/customer-stories/gondola",
   "https://openai.com/business/customer-stories/holidays-extras-codex",
@@ -400,10 +386,23 @@
   "https://huggingface.co/blog/allenai/molmo3-vllm",
   "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-  "https://openai.com/index/global-post-election-report"
+  "https://openai.com/index/global-post-election-report",
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+  "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://openai.com/index/how-we-built-intelligent-ui"
  ],
  "missions": [
-  "Write and execute a minimal Python Dockerfile build locally.",
   "Write a minimal GitHub Actions workflow file that sets up Python and executes pytest on push.",
   "Write a Python script executing a two-step pipeline that validates prior task state via JSON.",
   "Write a Python script to create and query a local SQLite print job database.",
@@ -432,10 +431,10 @@
   "Write a Python script implementing a basic plan act observe agent loop with mock state updates.",
   "Write a Python script that evaluates a mock structured extraction against a ground truth dictionary using programmatic assertions.",
   "Write an async Python script using asyncio and httpx to fetch three public API endpoints concurrently with timeout handling.",
-  "Write a Python retry loop with exponential backoff and an in-memory idempotency check."
+  "Write a Python retry loop with exponential backoff and an in-memory idempotency check.",
+  "Write a clean, layered Dockerfile for a Python service using a slim base image and dependency caching."
  ],
  "opportunities": [
-  "Containerized service health check implementation",
   "Memory-efficient streaming data export pipelines",
   "Lightweight local workflow state persistence pattern",
   "Local SQLite audit logging middleware for FastAPI",
@@ -464,6 +463,7 @@
   "Automated AI agent startup configuration validator pipeline",
   "Automated payload contract testing for vendor feeds",
   "Asynchronous SQLite table enrichment pipeline worker",
-  "Automated Job State Reconciler Pipeline"
+  "Automated Job State Reconciler Pipeline",
+  "Automated SQLite Remote Data Ingestion Worker"
  ]
 }
