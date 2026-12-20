@@ -1,70 +1,59 @@
-<h1>Morning Brief: Saturday 19 December 2026</h1>
+<h1>Morning Brief: Sunday 20 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>OpenAI Details Architecture for Dynamic UI Rendering in ChatGPT</h3>
+<h3>Datasette.io Built on Datasette</h3>
 <ul>
-<li><b>What happened</b>: OpenAI published an engineering breakdown on rendering dynamic, interactive UI components from model outputs using a structured response format, server-side compiler, client runtime, and platform-native renderers.</li>
-<li><b>Why it matters</b>: It addresses the unpredictable boundary between generative model outputs and client-side rendering by treating interface creation as a compiled, declarative system instead of raw markdown or arbitrary code.</li>
-<li><b>Hype check</b>: A practical engineering architecture solving real client-side model rendering challenges.</li>
-<li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: Directly applicable to Claude2InDesign, where generative model outputs are translated into rigid, native InDesign layouts; studying these schema and compilation patterns improves your parsing structures and structural error prevention.</li>
-<li><b>Source</b>: <a href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT (OpenAI)</a></li>
+<li><b>What happened</b>: Simon Willison detailed how datasette.io and its advent calendar are built using Datasette, MacWhisper, and Claude for video transcripts.</li>
+<li><b>Why it matters</b>: Demonstrates how lightweight, database-backed architectures serve static content and search interfaces directly from structured data without heavy server frameworks.</li>
+<li><b>Hype check</b>: A practical look at publishing lightweight data applications.</li>
+<li><b>Verdict</b>: Test.</li>
+<li><b>Your angle</b>: Connects to your experience restructuring marketplace listing data into a product catalogue, sharpening your ability to present structured SQLite databases through minimal interfaces.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/19/datasette-io/">Simon Willison</a></li>
 </ul>
-<h3>Simon Willison Releases Datasette Open Data Ingestion Plugins</h3>
+<h3>The AI User Divide</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison launched two open-source plugins—`datasette-import-from-url` and `datasette-open-data-search`—that let users search open data portals like Socrata and import remote CSV, TSV, and JSON feeds straight into local SQLite tables via URL.</li>
-<li><b>Why it matters</b>: Simplifies the process of fetching and storing external structured datasets into lightweight local databases.</li>
-<li><b>Hype check</b>: A grounded, practical software release for working with open web data.</li>
-<li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Relevant to your data pipeline work with product catalogues and trade feeds, demonstrating how to build pragmatic, rapid ingestion tools without complex infrastructure.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">Search open data portals and import data into Datasette (Datasette Advent Day 18) (Simon Willison)</a></li>
+<li><b>What happened</b>: Maciej Cegłowski observed a sharp divide between text chatbot users who remain skeptical and developers using AI for data and code who see immediate value.</li>
+<li><b>Why it matters</b>: Highlights the distinction between conversational AI gimmicks and applied engineering.</li>
+<li><b>Hype check</b>: Reflects real-world software development versus casual chat use.</li>
+<li><b>Verdict</b>: Test and reflect.</li>
+<li><b>Your angle</b>: Aligns with your work on Claude-to-InDesign and job card print automation, proving you treat AI as a programmable component within business logic.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">Simon Willison</a></li>
 </ul>
-<h3>Nine PBS Loses Access to 50TB of Data After Provider Outage</h3>
+<h3>FAA AI Rollout Criticized by Whistleblower</h3>
 <ul>
-<li><b>What happened</b>: Nine PBS lost access to 50 terabytes of data after its cloud storage provider suddenly went dark, forcing the station to address single points of failure and backup strategies.</li>
-<li><b>Why it matters</b>: Serves as a real-world case study on the risks of vendor lock-in and the necessity of multi-tiered backup architectures.</li>
-<li><b>Hype check</b>: A clear operational example highlighting reliance risks on external service providers.</li>
-<li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: In your print job card automation work, relying on single external endpoints like Google Sheets creates risks; implementing automated local or secondary cold storage mirroring prevents single-provider operational failure.</li>
-<li><b>Source</b>: <a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/">PBS station learned “important lessons” after losing access to 50TB of data (Ars Technica)</a></li>
-</ul>
-<h3>OpenAI Examines Human Verification Rates in Autonomous Agent Loops</h3>
-<ul>
-<li><b>What happened</b>: OpenAI published research analyzing human supervision over Codex agents in research settings, measuring how reliably reviewers catch flawed agent decisions versus trusting outputs.</li>
-<li><b>Why it matters</b>: Provides empirical insight into human supervisory failures within agentic workflows.</li>
-<li><b>Hype check</b>: A methodology-focused study analyzing practical oversight limits in automated agent environments.</li>
-<li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: Helps in designing human-in-the-loop verification layers for your CRM and trade automation setups to mitigate unmonitored agent drift.</li>
-<li><b>Source</b>: <a href="https://openai.com/index/human-oversight-of-ai-research">Staying in the loop: Measuring human oversight of agent-mediated AI research (OpenAI)</a></li>
+<li><b>What happened</b>: An FAA air traffic controller raised concerns over the SMART system rollout, citing lack of operational training and integration testing.</li>
+<li><b>Why it matters</b>: Underscores the necessity of seamless integration, training, and fallback mechanisms in operational environments.</li>
+<li><b>Hype check</b>: Learn from the architectural breakdown.</li>
+<li><b>Verdict</b>: Learn.</li>
+<li><b>Your angle</b>: Connects to your physical-world print automation work, showing you design systems with grace periods, input validation, and clear error states for human end-users.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch AI</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: Automated SQLite Remote Data Ingestion Worker</li>
-<li><b>Problem it solves</b>: Ingests, validates, and deduplicates remote vendor catalogues, price sheets, and public datasets without requiring heavyweight infrastructure</li>
-<li><b>Free to try</b>: Yes, built entirely using the Python standard library and SQLite</li>
-<li><b>Skill gained</b>: Robust HTTP header validation, streaming ingestion, database upserts, and defensive schema mapping</li>
+<li>Automated data schema validation and pull request check workflow for incoming trade datasets.</li>
+<li>Prevents database ingestion pipeline failures caused by unannounced changes in raw vendor files or marketplace export formats.</li>
+<li>Free to try using Python, Pydantic, and basic command line scripts.</li>
+<li>Skill gained: Pipeline resilience, schema contract enforcement, and API integration reliability.</li>
 </ul>
-<h2>Learning Moment: Docker fundamentals for Python services</h2>
+<h2>Learning Moment: CI/CD with GitHub Actions</h2>
 <ul>
-<li>Environment differences between local setups and production servers frequently lead to silent runtime failures.</li>
-<li>Docker packages an application, Python runtime, system dependencies, and configuration into a standardized, executable container image.</li>
-<li>A basic Python service `Dockerfile` consists of five primary instructions: `FROM` (base image), `WORKDIR` (container directory), `COPY`/`RUN` (install dependencies), `COPY` (source code), and `CMD` (startup command).</li>
-<li>Docker builds layer by layer, caching steps sequentially to ensure uniform execution across local machines, cloud servers, and on-premises environments.</li>
-<li>Containerization eliminates ambient dependency issues, enabling clear versioning, security scanning, and reliable CI/CD deployment pipelines.</li>
-<li><b>Example</b>: Writing a `Dockerfile` for a FastAPI OCR parser starting with `FROM python:3.11-slim`, installing `requirements.txt`, copying local code, and serving the app via `uvicorn`.</li>
+<li>Automatically builds, tests, and verifies code on every push to ensure broken code never reaches production.</li>
+<li>Replaces manual testing and deployment with remote automated runners configured via repository YAML files.</li>
+<li>Triggers on events like pushes or pull requests to set up environments, install dependencies, and run test suites.</li>
+<li>Non-negotiable industry standard for enforcing code quality and catching breaking API changes.</li>
+<li><b>Example:</b> In Project Jarvis, pushing a code change triggers GitHub Actions to spin up a fresh environment, install dependencies, and run pytest to verify prompt formatting and RSS parsing before deployment.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Upgrade how you frame your job card print automation project by documenting it in a technical README as an end-to-end edge deployment rather than a local Python script.</li>
-<li>Emphasize how your system handles operational constraints, including physical shop-floor camera inputs, vision API parsing, headless Fiery print controller integration, low lighting edge cases, and zero-licence-cost architectural design.</li>
+<li>Frame placement work at Redo Print and Design Ltd around technical delivery, edge-case handling, and concrete outcomes rather than daily duties.</li>
+<li>Highlight transforming manual Illustrator workflows into native InDesign output and eliminating manual UI interactions using phone-based job card automation.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Spend 20 minutes writing and verifying a minimal, production-ready Dockerfile for a Python service.</p>
+<p>Add a basic automated testing pipeline to one of your personal Python repositories using GitHub Actions.</p>
 <ul>
-<li>☐ Create a clean directory containing a dummy `main.py` and a basic `requirements.txt` file.</li>
-<li>☐ Draft a Dockerfile using a slim Python base image (e.g., `python:3.11-slim`) and set the container working directory.</li>
-<li>☐ Add instructions to copy `requirements.txt` and install dependencies using `--no-cache-dir` to optimize layer caching.</li>
-<li>☐ Copy the remaining source files into the container image and define the executable `CMD` array.</li>
-<li>☐ Review the line-by-line syntax of your completed Dockerfile to confirm understanding of each instruction.</li>
+<li>☐ Create a workflow YAML file inside a `.github/workflows` directory.</li>
+<li>☐ Configure the workflow to trigger on every push.</li>
+<li>☐ Add steps to set up a Python environment and install dependencies.</li>
+<li>☐ Add a step to run a basic script or test pass.</li>
 </ul>
