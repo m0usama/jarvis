@@ -1,13 +1,10 @@
-# Sources for 2026-12-20 (full)
+# Sources for 2026-12-21 (full)
 
-Learning concept: CI/CD with GitHub Actions
+Learning concept: Workflow orchestration: cron versus Airflow and Prefect
 
-- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) (Simon Willison, 19 Dec 23:56 UTC)
-- [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) (Simon Willison, 19 Dec 21:53 UTC)
-- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) (TechCrunch AI, 19 Dec 20:43 UTC)
-- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch AI, 19 Dec 20:05 UTC)
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) (The Verge AI, 19 Dec 10:00 UTC)
-- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) (The Verge AI, 19 Dec 09:00 UTC)
-- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) (The Verge AI, 19 Dec 08:00 UTC)
-
-Feeds that failed: Google DeepMind
+- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) (The Verge AI, 20 Dec 21:03 UTC)
+- [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch AI, 21 Dec 01:00 UTC)
+- [The Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) (Simon Willison, 20 Dec 22:50 UTC)
+- [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/) (TechCrunch AI, 20 Dec 21:48 UTC)
+- [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/) (TechCrunch AI, 20 Dec 21:05 UTC)
+- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) (The Verge AI, 20 Dec 06:59 UTC)
