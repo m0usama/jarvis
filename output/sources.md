@@ -2,6 +2,7 @@
 
 Learning concept: Data pipelines: ETL versus ELT
 
+- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge AI, 22 Dec 05:41 UTC)
 - [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) (Simon Willison, 21 Dec 23:59 UTC)
 - [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison, 21 Dec 23:47 UTC)
 - [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) (The Verge AI, 21 Dec 18:05 UTC)
@@ -14,7 +15,6 @@ Learning concept: Data pipelines: ETL versus ELT
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (GitHub Blog, 21 Dec 17:30 UTC)
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (Hugging Face, 21 Dec 17:08 UTC)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (GitHub Blog, 21 Dec 16:00 UTC)
-- [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic) (The Verge AI, 21 Dec 10:00 UTC)
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager) (OpenAI, 21 Dec 14:00 UTC)
 
 Feeds that failed: Google DeepMind

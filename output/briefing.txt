@@ -1,5 +1,5 @@
 It's Tuesday the 22 of December. The full briefing could not be generated today, so here is the short version.
 
-Headlines from the last 24 hours. From Simon Willison: Quoting Artificial Analysis. From Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you. From The Verge AI: Nvidia scandal propels Congress to crack down on chip exports. From TechCrunch AI: Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it. From TechCrunch AI: OpenAI is loosening restrictions on its models for cybersecurity pros. From Simon Willison: Datasette Files (Datasette Advent Day 21).
+Headlines from the last 24 hours. From The Verge AI: Meta Muses can now talk to each other. From Simon Willison: Quoting Artificial Analysis. From Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you. From The Verge AI: Nvidia scandal propels Congress to crack down on chip exports. From TechCrunch AI: Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it. From TechCrunch AI: OpenAI is loosening restrictions on its models for cybersecurity pros.
 
 That's everything for now.
