@@ -16,5 +16,3 @@ Learning concept: Data pipelines: ETL versus ELT
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (Hugging Face, 21 Dec 17:08 UTC)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (GitHub Blog, 21 Dec 16:00 UTC)
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager) (OpenAI, 21 Dec 14:00 UTC)
-
-Feeds that failed: Google DeepMind
