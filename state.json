@@ -1,20 +1,6 @@
 {
- "curriculum_index": 74,
+ "curriculum_index": 75,
  "seen": [
-  "https://openai.com/index/introducing-chatgpt-wallet",
-  "https://www.theverge.com/podcast/1032866/jensen-huang-nvidia-china-trump-vergecast",
-  "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-  "https://openai.com/business/customer-stories/shield",
-  "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-  "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-  "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-  "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-  "https://simonwillison.net/2026/Nov/14/datasette-vega/",
-  "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-  "https://www.theverge.com/tech/1033781/nvidia-jensen-huang-last-visionary-showman-founder-ceo",
-  "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-  "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-  "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
   "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
   "https://simonwillison.net/2026/Nov/15/datasette/",
   "https://simonwillison.net/2026/Nov/15/datasette-2/",
@@ -400,10 +386,23 @@
   "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "https://simonwillison.net/2026/Dec/21/datasette-files/",
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+  "https://openai.com/index/voyager"
  ],
  "missions": [
-  "Write a Python script to create and query a local SQLite print job database.",
   "Write a Python script using SQLite to run EXPLAIN QUERY PLAN on synthetic data before and after creating an index.",
   "Write a Python script transforming raw order data into a structured schema",
   "Write a FastAPI app with custom dependency verification and background request logging.",
@@ -432,10 +431,10 @@
   "Write a Python retry loop with exponential backoff and an in-memory idempotency check.",
   "Write a clean, layered Dockerfile for a Python service using a slim base image and dependency caching.",
   "Create a basic GitHub Actions workflow file that runs automated test checks on every repository push.",
-  "Write a Python script implementing sequential task execution with upstream dependency and failure checks."
+  "Write a Python script implementing sequential task execution with upstream dependency and failure checks.",
+  "Write a Python script demonstrating ELT by loading raw dictionaries into SQLite and transforming them with SQL."
  ],
  "opportunities": [
-  "Local SQLite audit logging middleware for FastAPI",
   "Diagnostic database query plan analysis",
   "Modular data transformation with dbt and schemas",
   "FastAPI Production Dependency and Background Task",
@@ -464,6 +463,7 @@
   "Automated Job State Reconciler Pipeline",
   "Automated SQLite Remote Data Ingestion Worker",
   "Automated data schema validation pipeline check",
-  "Client-side interactive database viewer with Datasette Lite"
+  "Client-side interactive database viewer with Datasette Lite",
+  "Staged file ingestion pipeline with SQLite"
  ]
 }

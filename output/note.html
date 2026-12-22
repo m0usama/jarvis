@@ -1,15 +1,58 @@
 <h1>Morning Brief: Tuesday 22 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
-<h2>Headlines (the last 24 hours)</h2>
-<p>The full briefing could not be generated today.</p>
+<h2>Top Stories</h2>
+<h3>Claude 5.6 Sonnet and Opus</h3>
 <ul>
-<li><b>The Verge AI:</b> <a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces">Meta Muses can now talk to each other</a></li>
-<li><b>Simon Willison:</b> <a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/">Quoting Artificial Analysis</a></li>
-<li><b>Simon Willison:</b> <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a></li>
-<li><b>The Verge AI:</b> <a href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">Nvidia scandal propels Congress to crack down on chip exports</a></li>
-<li><b>TechCrunch AI:</b> <a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</a></li>
-<li><b>TechCrunch AI:</b> <a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">OpenAI is loosening restrictions on its models for cybersecurity pros</a></li>
-<li><b>Simon Willison:</b> <a href="https://simonwillison.net/2026/Dec/21/datasette-files/">Datasette Files (Datasette Advent Day 21)</a></li>
-<li><b>TechCrunch AI:</b> <a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</a></li>
+<li><b>What happened</b>: Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, offering major capability upgrades for coding and professional workflows at the same price as their predecessors with doubled usage limits.</li>
+<li><b>Why it matters</b>: Opus 5.6 took the top spot on Artificial Analysis's Intelligence Index at less than half the cost per task compared to competing flagship benchmarks, making it a high-impact release for production LLM applications.</li>
+<li><b>Hype check</b>: Real, high-impact release rather than marketing spin, though Anthropic introduced research-related usage restrictions.</li>
+<li><b>Verdict</b>: test</li>
+<li><b>Your angle</b>: Connects directly to your Claude2InDesign project, where complex structural JSON generation, typography styling, and multi-page layout logic depend on top-tier reasoning. Evaluating Sonnet 5.6 builds model benchmarking and prompt regression testing skills.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison)</a></li>
+</ul>
+<h3>Datasette Files (Datasette Advent Day 21)</h3>
+<ul>
+<li><b>What happened</b>: Simon Willison highlighted Datasette Files, a new plugin that brings dedicated file storage and management to SQLite databases, allowing binary content to be stored in BLOB tables, local filesystems, or object storage like Amazon S3.</li>
+<li><b>Why it matters</b>: It is a practical, production-ready utility addressing where to keep assets linked to structured records.</li>
+<li><b>Hype check</b>: Practical, production-ready utility.</li>
+<li><b>Verdict</b>: learn</li>
+<li><b>Your angle</b>: Connects to your Job Card Print Automation, where physical job card photographs taken on mobile must be stored and indexed alongside extracted metadata, building skills in hybrid data architectures.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/21/datasette-files/">Datasette Files (Datasette Advent Day 21) (Simon Willison)</a></li>
+</ul>
+<h3>Meta Muses can now talk to each other</h3>
+<ul>
+<li><b>What happened</b>: Meta announced its Muse Network, letting individual Meta Muse agents talk and coordinate with each other in the background across different users to tackle shared objectives.</li>
+<li><b>Why it matters</b>: Consumer-facing cross-user coordination without clear enterprise guardrails carries heavy marketing positioning.</li>
+<li><b>Hype check</b>: Heavy marketing positioning.</li>
+<li><b>Verdict</b>: ignore</li>
+<li><b>Your angle</b>: Focus your AI engineering track effort on deterministic, inspectable patterns like tool use and structured orchestration rather than opaque social agent networks.</li>
+<li><b>Source</b>: <a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces">Meta Muses can now talk to each other (The Verge AI)</a></li>
+</ul>
+<h2>Automation Opportunity</h2>
+<ul>
+<li>What it is: A staged file ingestion pipeline using Python and SQLite.</li>
+<li>Problem it solves: Handles incoming file uploads alongside structured metadata for print production intake and CRM document attachments.</li>
+<li>Free to try: Free to build using standard Python libraries and FastAPI.</li>
+<li>Skill gained: Builds direct skills in stateful document ingestion, schema mapping, and resilient file-handling patterns.</li>
+</ul>
+<h2>Learning Moment: Data Pipelines: ETL versus ELT</h2>
+<ul>
+<li>ETL stands for Extract, Transform, Load, where data is transformed on a dedicated server before being loaded into the destination database.</li>
+<li>ELT stands for Extract, Load, Transform, where raw data is loaded immediately into storage with minimal alteration, and transformations happen entirely inside the database engine using SQL.</li>
+<li>ETL is ideal for strictly validating sensitive data, anonymising personal info, or running complex Python transformations.</li>
+<li>ELT preserves raw data forever, allowing business logic to be rewritten and transformations re-run later without re-fetching upstream sources.</li>
+<li><b>Example:</b> For a product catalogue restructure, running a Python script to clean marketplace files and write pristine data into a database is ETL; dumping raw records into SQLite and running SQL views to transform them into a clean schema is ELT.</li>
+</ul>
+<h2>Career Move</h2>
+<ul>
+<li>Turn the trade data restructuring you conducted during your placement into an explicit data pipeline case study on GitHub, framing it as a documented pipeline that transformed messy marketplace exports into a normalised e-commerce catalogue.</li>
+<li>Write an architectural summary outlining how you handled dirty legacy fields, enforced schema validation rules, and tracked data consistency across tables to demonstrate production-minded data engineering discipline.</li>
+</ul>
+<h2>Today's Mission</h2>
+<p>Write a simple Python script demonstrating the ELT pattern locally in fifteen to thirty minutes.</p>
+<ul>
+<li>☐ Take an array of raw dictionary records containing mixed types and missing fields</li>
+<li>☐ Insert them directly into an unvalidated raw table in an in-memory SQLite database</li>
+<li>☐ Execute a single SQL query that extracts, cleans, and casts those rows into a structured target table</li>
 </ul>
