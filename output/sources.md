@@ -1,20 +1,17 @@
-# Sources for 2026-12-22 (full)
+# Sources for 2026-12-23 (full)
 
-Learning concept: Data pipelines: ETL versus ELT
+Learning concept: SQL indexing and query plans
 
-- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge AI, 22 Dec 05:41 UTC)
-- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) (Simon Willison, 21 Dec 23:59 UTC)
-- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison, 21 Dec 23:47 UTC)
-- [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) (The Verge AI, 21 Dec 18:05 UTC)
-- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/) (TechCrunch AI, 21 Dec 21:55 UTC)
-- [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/) (TechCrunch AI, 21 Dec 21:35 UTC)
-- [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) (Simon Willison, 21 Dec 20:27 UTC)
-- [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch AI, 21 Dec 20:14 UTC)
-- [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) (The Verge AI, 21 Dec 14:00 UTC)
-- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (Hugging Face, 21 Dec 18:12 UTC)
-- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (GitHub Blog, 21 Dec 17:30 UTC)
-- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (Hugging Face, 21 Dec 17:08 UTC)
-- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (GitHub Blog, 21 Dec 16:00 UTC)
-- [Introducing OpenAI Voyager](https://openai.com/index/voyager) (OpenAI, 21 Dec 14:00 UTC)
-
-Feeds that failed: Google DeepMind
+- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) (Simon Willison, 22 Dec 23:58 UTC)
+- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) (Simon Willison, 22 Dec 23:57 UTC)
+- [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/) (Simon Willison, 22 Dec 23:53 UTC)
+- [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement) (The Verge AI, 22 Dec 17:54 UTC)
+- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch AI, 22 Dec 21:13 UTC)
+- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/) (TechCrunch AI, 22 Dec 20:43 UTC)
+- [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize) (The Verge AI, 22 Dec 14:43 UTC)
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) (OpenAI, 22 Dec 19:00 UTC)
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/) (TechCrunch AI, 22 Dec 16:41 UTC)
+- [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (GitHub Blog, 22 Dec 16:00 UTC)
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (Google DeepMind, 22 Dec 14:02 UTC)
+- [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites) (The Verge AI, 22 Dec 08:27 UTC)
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) (OpenAI, 22 Dec 12:00 UTC)

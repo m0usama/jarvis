@@ -1,19 +1,6 @@
 {
- "curriculum_index": 75,
+ "curriculum_index": 76,
  "seen": [
-  "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-  "https://simonwillison.net/2026/Nov/15/datasette/",
-  "https://simonwillison.net/2026/Nov/15/datasette-2/",
-  "https://openai.com/index/step-toward-defining-the-standard-model",
-  "https://openai.com/index/our-new-blog-for-science",
-  "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-  "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-  "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-  "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-  "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-  "https://simonwillison.net/2026/Nov/16/llm/",
-  "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-  "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
   "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
   "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
   "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
@@ -400,10 +387,22 @@
   "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
   "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-  "https://openai.com/index/voyager"
+  "https://openai.com/index/voyager",
+  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+  "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "https://openai.com/index/chatgpt-financial-services-updates",
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "https://openai.com/index/openai-safety-cases-update"
  ],
  "missions": [
-  "Write a Python script using SQLite to run EXPLAIN QUERY PLAN on synthetic data before and after creating an index.",
   "Write a Python script transforming raw order data into a structured schema",
   "Write a FastAPI app with custom dependency verification and background request logging.",
   "Write a Python queue script simulating event-driven print job processing in a background thread.",
@@ -432,10 +431,10 @@
   "Write a clean, layered Dockerfile for a Python service using a slim base image and dependency caching.",
   "Create a basic GitHub Actions workflow file that runs automated test checks on every repository push.",
   "Write a Python script implementing sequential task execution with upstream dependency and failure checks.",
-  "Write a Python script demonstrating ELT by loading raw dictionaries into SQLite and transforming them with SQL."
+  "Write a Python script demonstrating ELT by loading raw dictionaries into SQLite and transforming them with SQL.",
+  "Write a Python script using SQLite to compare query plans between an unindexed table scan and an indexed search."
  ],
  "opportunities": [
-  "Diagnostic database query plan analysis",
   "Modular data transformation with dbt and schemas",
   "FastAPI Production Dependency and Background Task",
   "Asynchronous background worker queue with Redis",
@@ -464,6 +463,7 @@
   "Automated SQLite Remote Data Ingestion Worker",
   "Automated data schema validation pipeline check",
   "Client-side interactive database viewer with Datasette Lite",
-  "Staged file ingestion pipeline with SQLite"
+  "Staged file ingestion pipeline with SQLite",
+  "Automated query performance tracing worker"
  ]
 }

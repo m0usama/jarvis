@@ -1,58 +1,60 @@
-<h1>Morning Brief: Tuesday 22 December 2026</h1>
+<h1>Morning Brief: Wednesday 23 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Claude 5.6 Sonnet and Opus</h3>
+<h3>Tracing Slow SQL with OpenTelemetry in Datasette</h3>
 <ul>
-<li><b>What happened</b>: Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, offering major capability upgrades for coding and professional workflows at the same price as their predecessors with doubled usage limits.</li>
-<li><b>Why it matters</b>: Opus 5.6 took the top spot on Artificial Analysis's Intelligence Index at less than half the cost per task compared to competing flagship benchmarks, making it a high-impact release for production LLM applications.</li>
-<li><b>Hype check</b>: Real, high-impact release rather than marketing spin, though Anthropic introduced research-related usage restrictions.</li>
-<li><b>Verdict</b>: test</li>
-<li><b>Your angle</b>: Connects directly to your Claude2InDesign project, where complex structural JSON generation, typography styling, and multi-page layout logic depend on top-tier reasoning. Evaluating Sonnet 5.6 builds model benchmarking and prompt regression testing skills.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison)</a></li>
+<li><b>What happened:</b> Simon Willison highlighted Alex Garcia's demonstration of using OpenTelemetry traces in Datasette to diagnose and fix a slow SQL query across seven million flights.</li>
+<li><b>Why it matters:</b> Distributed tracing is becoming the standard for monitoring and debugging data-driven web applications and pipelines, identifying whether latency comes from network overhead, serialization, or unindexed query plans.</li>
+<li><b>Hype check:</b> Real, practical engineering development rather than marketing.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Directly connects to your data science and data engineering track, especially managing and querying e-commerce analytics and structured catalogues, giving you practical observability skills to profile production bottlenecks.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></li>
 </ul>
-<h3>Datasette Files (Datasette Advent Day 21)</h3>
+<h3>Analytics Agents Learning Between Requests</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison highlighted Datasette Files, a new plugin that brings dedicated file storage and management to SQLite databases, allowing binary content to be stored in BLOB tables, local filesystems, or object storage like Amazon S3.</li>
-<li><b>Why it matters</b>: It is a practical, production-ready utility addressing where to keep assets linked to structured records.</li>
-<li><b>Hype check</b>: Practical, production-ready utility.</li>
-<li><b>Verdict</b>: learn</li>
-<li><b>Your angle</b>: Connects to your Job Card Print Automation, where physical job card photographs taken on mobile must be stored and indexed alongside extracted metadata, building skills in hybrid data architectures.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/21/datasette-files/">Datasette Files (Datasette Advent Day 21) (Simon Willison)</a></li>
+<li><b>What happened:</b> GitHub Blog explored architectural steps for data analytics agents that learn between requests, retaining operational context, adapting querying logic, and refining outputs based on prior interactions.</li>
+<li><b>Why it matters:</b> Represents an underlying shift toward continuous context retention across business queries.</li>
+<li><b>Hype check:</b> Agentic self-improvement attracts conceptual hype, but continuous context retention is a legitimate trend.</li>
+<li><b>Verdict:</b> Test (cautiously).</li>
+<li><b>Your angle:</b> Aligns with your AI engineering track and Project Jarvis experience with scheduled workflows, helping you structure agent memory and context updates for internal business intelligence bots.</li>
+<li><b>Source:</b> <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">What if your data analytics agent can learn in between requests?</a></li>
 </ul>
-<h3>Meta Muses can now talk to each other</h3>
+<h3>Real-Time Security Oversight for AI Agents</h3>
 <ul>
-<li><b>What happened</b>: Meta announced its Muse Network, letting individual Meta Muse agents talk and coordinate with each other in the background across different users to tackle shared objectives.</li>
-<li><b>Why it matters</b>: Consumer-facing cross-user coordination without clear enterprise guardrails carries heavy marketing positioning.</li>
-<li><b>Hype check</b>: Heavy marketing positioning.</li>
-<li><b>Verdict</b>: ignore</li>
-<li><b>Your angle</b>: Focus your AI engineering track effort on deterministic, inspectable patterns like tool use and structured orchestration rather than opaque social agent networks.</li>
-<li><b>Source</b>: <a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces">Meta Muses can now talk to each other (The Verge AI)</a></li>
+<li><b>What happened:</b> Google DeepMind shared an assessment of a built-in security oversight system providing real-time runtime monitoring and checking tool payloads before execution.</li>
+<li><b>Why it matters:</b> Real-time runtime safety acts as an independent guardrail and is a critical architectural requirement for unattended production systems accessing external tools, APIs, and file systems.</li>
+<li><b>Hype check:</b> Early enterprise research contains some corporate positioning, but runtime safety is critical.</li>
+<li><b>Verdict:</b> Learn (the concept).</li>
+<li><b>Your angle:</b> Relates to your automation engineering track and job card print automation pipeline, teaching defensive system design by placing an independent verification layer between an AI model and a physical execution endpoint.</li>
+<li><b>Source:</b> <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Bringing real-time security oversight to AI agents</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li>What it is: A staged file ingestion pipeline using Python and SQLite.</li>
-<li>Problem it solves: Handles incoming file uploads alongside structured metadata for print production intake and CRM document attachments.</li>
-<li>Free to try: Free to build using standard Python libraries and FastAPI.</li>
-<li>Skill gained: Builds direct skills in stateful document ingestion, schema mapping, and resilient file-handling patterns.</li>
+<li>Automated query performance tracing worker using open-source Python telemetry instrumentation and database connectors to wrap calls in lightweight OpenTelemetry spans.</li>
+<li>Solves silent latency degradation and guessing bottlenecks in internal reporting dashboards and unattended extraction pipelines.</li>
+<li>Free to try using completely free open-source libraries.</li>
+<li>Gains skills in systems observability, application profiling, and production telemetry.</li>
 </ul>
-<h2>Learning Moment: Data Pipelines: ETL versus ELT</h2>
+<h2>Learning Moment: SQL Indexing and Query Plans</h2>
 <ul>
-<li>ETL stands for Extract, Transform, Load, where data is transformed on a dedicated server before being loaded into the destination database.</li>
-<li>ELT stands for Extract, Load, Transform, where raw data is loaded immediately into storage with minimal alteration, and transformations happen entirely inside the database engine using SQL.</li>
-<li>ETL is ideal for strictly validating sensitive data, anonymising personal info, or running complex Python transformations.</li>
-<li>ELT preserves raw data forever, allowing business logic to be rewritten and transformations re-run later without re-fetching upstream sources.</li>
-<li><b>Example:</b> For a product catalogue restructure, running a Python script to clean marketplace files and write pristine data into a database is ETL; dumping raw records into SQLite and running SQL views to transform them into a clean schema is ELT.</li>
+<li>Without an index, a relational database performs a sequential, linear-time full table scan from disk into memory.</li>
+<li>An index is an auxiliary data structure (commonly a balanced tree) holding a sorted pointer map to physical rows, reducing lookups to logarithmic time.</li>
+<li>Query plans inspected via `EXPLAIN QUERY PLAN` show whether an engine uses an index or scans a table.</li>
+<li>Using wildcards on indexed columns or wrapping them in functions can cause the engine to disregard indexes and fall back to expensive full scans.</li>
+<li><b>Example:</b> In a `print_orders` table with hundreds of thousands of rows, filtering by `customer_id` and `order_status` without an index results in `SCAN TABLE print_orders`; adding a composite index on those columns changes the plan to `SEARCH TABLE print_orders USING INDEX`.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Turn the trade data restructuring you conducted during your placement into an explicit data pipeline case study on GitHub, framing it as a documented pipeline that transformed messy marketplace exports into a normalised e-commerce catalogue.</li>
-<li>Write an architectural summary outlining how you handled dirty legacy fields, enforced schema validation rules, and tracked data consistency across tables to demonstrate production-minded data engineering discipline.</li>
+<li>Upgrade generic CV and portfolio descriptions of database work (e.g., "maintained internal databases") by highlighting technical architecture, data integrity constraints, schema design, and data normalization.</li>
+<li>Detail how you structured relational tables, defined primary and foreign keys, and applied indexing to ensure fast retrieval, demonstrating core database engineering competence.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Write a simple Python script demonstrating the ELT pattern locally in fifteen to thirty minutes.</p>
+<p>Execute a fifteen-minute practical exercise analyzing query plans in an in-memory SQLite database to observe the transition from a table scan to an index search.</p>
 <ul>
-<li>☐ Take an array of raw dictionary records containing mixed types and missing fields</li>
-<li>☐ Insert them directly into an unvalidated raw table in an in-memory SQLite database</li>
-<li>☐ Execute a single SQL query that extracts, cleans, and casts those rows into a structured target table</li>
+<li>☐ Open your terminal or a local Python environment and initialize an in-memory SQLite database.</li>
+<li>☐ Create a simple table populated with several thousand mock rows.</li>
+<li>☐ Run an `EXPLAIN QUERY PLAN` statement on an unindexed filter query and print the result.</li>
+<li>☐ Create an index on the filtered column.</li>
+<li>☐ Re-run the `EXPLAIN QUERY PLAN` statement and print the execution plan to confirm the shift from scan to index search.</li>
 </ul>
