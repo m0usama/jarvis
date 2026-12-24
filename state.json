@@ -1,14 +1,6 @@
 {
- "curriculum_index": 76,
+ "curriculum_index": 77,
  "seen": [
-  "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-  "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-  "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-  "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
-  "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-  "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-  "https://openai.com/index/strengthening-online-child-safety",
-  "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
   "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
   "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
   "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
@@ -400,10 +392,17 @@
   "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
   "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-  "https://openai.com/index/openai-safety-cases-update"
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "https://simonwillison.net/2026/Dec/23/boris-cherny/"
  ],
  "missions": [
-  "Write a Python script transforming raw order data into a structured schema",
   "Write a FastAPI app with custom dependency verification and background request logging.",
   "Write a Python queue script simulating event-driven print job processing in a background thread.",
   "Write a Python script that securely loads configuration via environment variables with validation.",
@@ -432,10 +431,10 @@
   "Create a basic GitHub Actions workflow file that runs automated test checks on every repository push.",
   "Write a Python script implementing sequential task execution with upstream dependency and failure checks.",
   "Write a Python script demonstrating ELT by loading raw dictionaries into SQLite and transforming them with SQL.",
-  "Write a Python script using SQLite to compare query plans between an unindexed table scan and an indexed search."
+  "Write a Python script using SQLite to compare query plans between an unindexed table scan and an indexed search.",
+  "Write a Python script using SQLite to create and query a basic star schema with customer and stock dimensions around an order fact table."
  ],
  "opportunities": [
-  "Modular data transformation with dbt and schemas",
   "FastAPI Production Dependency and Background Task",
   "Asynchronous background worker queue with Redis",
   "Local SQLite data charting and visualization",
@@ -464,6 +463,7 @@
   "Automated data schema validation pipeline check",
   "Client-side interactive database viewer with Datasette Lite",
   "Staged file ingestion pipeline with SQLite",
-  "Automated query performance tracing worker"
+  "Automated query performance tracing worker",
+  "Browser-based SQLite data intake and cleaning interface"
  ]
 }
