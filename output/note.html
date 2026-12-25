@@ -1,68 +1,59 @@
-<h1>Morning Brief: Thursday 24 December 2026</h1>
+<h1>Morning Brief: Friday 25 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Datasette Edit Released</h3>
+<h3>dbshare.town Enables SQLite Sharing via AT Protocol</h3>
 <ul>
-<li><b>What happened:</b> Simon Willison announced Datasette Edit, an in-browser tool running via WebAssembly to create, modify, and clean SQLite database files.</li>
-<li><b>Why it matters:</b> Enables building lightweight, zero-infrastructure review tools rather than relying on heavy web frameworks and database servers for simple administrative views.</li>
-<li><b>Hype check:</b> Functional developer tool rather than marketing fluff.</li>
+<li><b>What happened:</b> Alex Garcia launched dbshare.town, enabling users to publish and share portable SQLite databases across the web via the AT Protocol.</li>
+<li><b>Why it matters:</b> It demonstrates practical open data federation and lightweight public distribution for structured data files.</li>
+<li><b>Hype check:</b> Real development rather than marketing.</li>
 <li><b>Verdict:</b> Test.</li>
-<li><b>Your angle:</b> Directly connects to your work on the print business product catalogue and job card automation pipeline for manual verification and repair of messy inputs.</li>
-<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">Datasette Edit (Datasette Advent Day 23)</a></li>
+<li><b>Your angle:</b> Strengthens your data engineering track alongside your trade catalogue and job tracking pipelines, giving you an edge over candidates who only understand heavy, centralized databases.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/24/dbshare-town/">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></li>
 </ul>
-<h3>Claude Code Usage at Anthropic</h3>
+<h3>Things Task Manager Integrates with ChatGPT and Claude</h3>
 <ul>
-<li><b>What happened:</b> Anthropic engineer Boris Cherny noted merged code authored by Claude grew from low single digits to over 80% in 15 months, reaching nearly 100% today.</li>
-<li><b>Why it matters:</b> Shifts developer value away from manual syntax typing toward specification design, rigid automated testing, and failure boundary enforcement.</li>
-<li><b>Hype check:</b> Real operational metric from a frontier internal development environment at a leading lab.</li>
+<li><b>What happened:</b> To-do app Things added integrations allowing ChatGPT and Claude to create tasks, organize projects, and manage schedules via natural language.</li>
+<li><b>Why it matters:</b> Marks a broader production shift toward commercial software exposing structured tool-calling endpoints to LLMs.</li>
+<li><b>Hype check:</b> Genuine production shift toward structured tool-calling interfaces.</li>
 <li><b>Verdict:</b> Learn.</li>
-<li><b>Your angle:</b> Connects to your development habits and work on Claude2InDesign and Project Jarvis, reinforcing prompt orchestration, type contracts, and evaluation loops.</li>
-<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">Quoting Boris Cherny</a></li>
+<li><b>Your angle:</b> Connects directly to Claude2InDesign and CRM workflows; mastering structured function calling provides an advantage over candidates limited to raw chatbot interfaces.</li>
+<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude</a></li>
 </ul>
-<h3>Large-Scale Agent Operations Inside Anthropic</h3>
+<h3>Rabbit Launches OS3 Overhaul for R1 Hardware</h3>
 <ul>
-<li><b>What happened:</b> Reports describe Anthropic managing internal operations with tens of thousands of automated agents supervised at a high level by human teams.</li>
-<li><b>Why it matters:</b> Multi-agent coordination requires disciplined state tracking, explicit logging, deterministic recovery, and safe error isolation.</li>
-<li><b>Hype check:</b> Backed by external research and reflects an authentic architectural direction.</li>
-<li><b>Verdict:</b> Learn.</li>
-<li><b>Your angle:</b> Ties to your automation engineering track and scheduled orchestration in Project Jarvis, separating your work from basic chat wrappers.</li>
-<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">Inside Anthropic, AI agents run the show and humans try to catch up</a></li>
-</ul>
-<h3>Palo Alto Networks Acquiring Terra Security</h3>
-<ul>
-<li><b>What happened:</b> Palo Alto Networks plans to acquire Terra Security to defend against automated AI-driven security exploits.</li>
-<li><b>Why it matters:</b> Underscores that security evaluation and system boundaries for automated systems are maturing rapidly.</li>
-<li><b>Hype check:</b> Primarily an enterprise acquisition story with significant corporate positioning.</li>
+<li><b>What happened:</b> Rabbit released an agentic operating system update, OS3, aiming to improve action handling on the R1 device.</li>
+<li><b>Why it matters:</b> Attempts to resolve execution issues on autonomous consumer hardware.</li>
+<li><b>Hype check:</b> Leans heavily toward marketing until independent technical testing proves multi-step reliability.</li>
 <li><b>Verdict:</b> Ignore.</li>
-<li><b>Your angle:</b> Validates your long-term focus on strict system boundaries, though there is no practical codebase to test for immediate portfolio work.</li>
-<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">Palo Alto Networks to acquire Terra Security to tackle AI security threats</a></li>
+<li><b>Your angle:</b> Real businesses need absolute reliability over experimental gadgets; your experience with messy physical inputs and print hardware failure states is far more valuable.</li>
+<li><b>Source:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is:</b> An in-browser SQLite data cleaner and inspection harness built with Datasette Edit.</li>
-<li><b>Problem it solves:</b> Fixes corrupted character encodings, inconsistent columns, and missing keys locally without one-off Python cleaning scripts or remote servers.</li>
-<li><b>Free to try:</b> Entirely free and open source, running client-side via WebAssembly.</li>
-<li><b>Skill gained:</b> Decoupled data intake design and local database management.</li>
+<li>Automated print order webhook handler with offloaded task dispatch.</li>
+<li>Solves sluggish, blocking endpoints by immediately ingesting external requests and offloading long-running file generation or validation.</li>
+<li>Free to try using FastAPI and Python standard libraries locally.</li>
+<li>Builds non-blocking API design, request integrity verification, and asynchronous task decoupling skills.</li>
 </ul>
-<h2>Learning Moment: Star Schemas and dbt</h2>
+<h2>Learning Moment: FastAPI in production</h2>
 <ul>
-<li>Transactional normalized tables require expensive joins for reporting, whereas a star schema organises data into a central fact table and surrounding dimension tables.</li>
-<li>Fact tables hold quantitative measurements and foreign keys; dimension tables flatten descriptive context and attributes.</li>
-<li>dbt compiles modular SQL select statements directly in the analytical database to build tables/views, manage dependencies, and run automated data quality tests.</li>
-<li>Separating dimensional reporting prevents analytical queries from locking live operational transactional databases.</li>
-<li><b>Example:</b> Transforming raw print shop job, invoice, and machine logs via dbt into a `fact_print_runs` table linked to `dim_machines`, `dim_customers`, and `dim_materials` allows computing monthly margin per paper type without expensive joins on live records.</li>
+<li>Dependency injection (`Depends`) cleanly executes requirements like authentication or database sessions before routes run and manages cleanup automatically.</li>
+<li>Background tasks (`BackgroundTasks`) prevent long operations from delaying responses by returning immediate 200 confirmations while work runs asynchronously.</li>
+<li>Authentication utilities like `APIKeyHeader` centralize security into reusable dependencies rather than cluttering route logic.</li>
+<li>Separation of concerns ensures fast response times, explicit security boundaries, and modular testability.</li>
+<li><b>Example:</b> A print shop scanner webhook route uses an API key dependency for security, logs the photo intake to the database, appends a background task to run vision parsing and Google Sheets updates, and immediately returns a receipt confirmation.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Frame your B2B trade data and e-commerce analytics placement work as an analytical data pipeline rather than routine pandas cleaning or chart creation.</li>
-<li>Document raw data structures, schema design decisions, and automated validation tests in your portfolio to showcase enterprise data engineering capability.</li>
+<li>Document your job card print automation on GitHub framed as a decoupled physical intake service rather than a simple script.</li>
+<li>Highlight input validation, immediate client responses, downstream task offloading, and physical hardware failure handling to showcase production reliability.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Write a Python script using SQLite that creates a minimal star schema with customer and print stock dimension tables and a print orders fact table, inserts mock rows, and queries total spend per customer.</p>
+<p>Build a standalone FastAPI script with a protected endpoint that schedules a background task and returns an immediate response.</p>
 <ul>
-<li>☐ Create a local SQLite database file or in-memory connection using Python.</li>
-<li>☐ Define and create the `dim_customers`, `dim_print_stock`, and central `fact_print_orders` tables.</li>
-<li>☐ Insert mock records into both dimension tables and the central fact table.</li>
-<li>☐ Execute an analytical SQL query joining the tables to compute total spend per customer.</li>
+<li>☐ Create a standalone Python script using FastAPI and its test client.</li>
+<li>☐ Define an endpoint protected by an API key header dependency using `Depends`.</li>
+<li>☐ Schedule a background task function using `BackgroundTasks` that prints a completion log.</li>
+<li>☐ Return an immediate JSON response confirming receipt to the client.</li>
 </ul>

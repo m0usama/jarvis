@@ -1,12 +1,13 @@
-# Sources for 2026-12-24 (full)
+# Sources for 2026-12-25 (full)
 
-Learning concept: Data modelling: star schemas and dbt
+Learning concept: FastAPI in production: dependencies, background tasks, auth
 
-- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) (Simon Willison, 23 Dec 23:55 UTC)
-- [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch AI, 23 Dec 22:19 UTC)
-- [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch AI, 23 Dec 18:51 UTC)
-- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/) (TechCrunch AI, 23 Dec 18:12 UTC)
-- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (The Verge AI, 23 Dec 11:07 UTC)
-- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) (The Verge AI, 23 Dec 10:13 UTC)
-- [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999) (The Verge AI, 23 Dec 09:03 UTC)
-- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) (Simon Willison, 23 Dec 10:29 UTC)
+- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) (Simon Willison, 24 Dec 22:58 UTC)
+- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) (TechCrunch AI, 24 Dec 22:32 UTC)
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) (The Verge AI, 24 Dec 13:00 UTC)
+- [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/) (TechCrunch AI, 24 Dec 16:01 UTC)
+- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) (TechCrunch AI, 24 Dec 15:00 UTC)
+- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge AI, 24 Dec 08:08 UTC)
+- [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) (The Verge AI, 24 Dec 07:00 UTC)
+
+Feeds that failed: Google DeepMind
