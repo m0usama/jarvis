@@ -1,59 +1,68 @@
-<h1>Morning Brief: Friday 25 December 2026</h1>
+<h1>Morning Brief: Saturday 26 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>dbshare.town Enables SQLite Sharing via AT Protocol</h3>
+<h3>Anthropic 5.6 Guardrails Impact Internal Engineering Productivity</h3>
 <ul>
-<li><b>What happened:</b> Alex Garcia launched dbshare.town, enabling users to publish and share portable SQLite databases across the web via the AT Protocol.</li>
-<li><b>Why it matters:</b> It demonstrates practical open data federation and lightweight public distribution for structured data files.</li>
-<li><b>Hype check:</b> Real development rather than marketing.</li>
-<li><b>Verdict:</b> Test.</li>
-<li><b>Your angle:</b> Strengthens your data engineering track alongside your trade catalogue and job tracking pipelines, giving you an edge over candidates who only understand heavy, centralized databases.</li>
-<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/24/dbshare-town/">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></li>
+<li><b>What happened</b>: Sholto Douglas noted Anthropic's 5.6 model is highly capable but spiky and overly paranoid about rules, laws, and guardrails, which is currently the single greatest factor holding back internal engineering productivity.</li>
+<li><b>Why it matters</b>: Demonstrates the growing operational tension between defensive alignment and practical developer utility.</li>
+<li><b>Hype check</b>: A genuine operational note on model behavior rather than hype.</li>
+<li><b>Verdict</b>: Learn</li>
+<li><b>Your angle</b>: Connects to Claude2InDesign and vision parsing work; prompt failures often stem from aggressive guardrail refusals rather than missing context or capability limits.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Quoting Sholto Douglas, Anthropic (Simon Willison)</a></li>
 </ul>
-<h3>Things Task Manager Integrates with ChatGPT and Claude</h3>
+<h3>Automated Datasette Plugin Packaging with Claude Code and GitHub Actions</h3>
 <ul>
-<li><b>What happened:</b> To-do app Things added integrations allowing ChatGPT and Claude to create tasks, organize projects, and manage schedules via natural language.</li>
-<li><b>Why it matters:</b> Marks a broader production shift toward commercial software exposing structured tool-calling endpoints to LLMs.</li>
-<li><b>Hype check:</b> Genuine production shift toward structured tool-calling interfaces.</li>
-<li><b>Verdict:</b> Learn.</li>
-<li><b>Your angle:</b> Connects directly to Claude2InDesign and CRM workflows; mastering structured function calling provides an advantage over candidates limited to raw chatbot interfaces.</li>
-<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude</a></li>
+<li><b>What happened</b>: Simon Willison published a guide on building and releasing Datasette plugins using a cookiecutter template, Claude Code, and automated GitHub Actions workflows.</li>
+<li><b>Why it matters</b>: Demonstrates battle-tested open-source practices combining templating, agentic coding tools, and automated continuous deployment.</li>
+<li><b>Hype check</b>: Real, tested development workflow.</li>
+<li><b>Verdict</b>: Test</li>
+<li><b>Your angle</b>: Supports mastering testing and CI/CD pipelines in GitHub Actions, elevating loose Python scripts into enterprise-grade tooling.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">How I build and release Datasette plugins (Datasette Advent Day 25) (Simon Willison)</a></li>
 </ul>
-<h3>Rabbit Launches OS3 Overhaul for R1 Hardware</h3>
+<h3>AI Pace-Quitting Grows Across Frontier Labs in 2026</h3>
 <ul>
-<li><b>What happened:</b> Rabbit released an agentic operating system update, OS3, aiming to improve action handling on the R1 device.</li>
-<li><b>Why it matters:</b> Attempts to resolve execution issues on autonomous consumer hardware.</li>
-<li><b>Hype check:</b> Leans heavily toward marketing until independent technical testing proves multi-step reliability.</li>
-<li><b>Verdict:</b> Ignore.</li>
-<li><b>Your angle:</b> Real businesses need absolute reliability over experimental gadgets; your experience with messy physical inputs and print hardware failure states is far more valuable.</li>
-<li><b>Source:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</a></li>
+<li><b>What happened</b>: Researchers increasingly pace-quit major AI labs over concerns that commercial deployment velocity outpaces safety and regulation.</li>
+<li><b>Why it matters</b>: Reflects internal corporate and governance friction inside frontier AI laboratories.</li>
+<li><b>Hype check</b>: Real corporate friction, but not a technical tooling breakthrough.</li>
+<li><b>Verdict</b>: Ignore</li>
+<li><b>Your angle</b>: No direct link to your immediate technical backlog or software engineering focus.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">2026 was the year AI pace-quitting became a thing (TechCrunch AI)</a></li>
+</ul>
+<h3>Scrutiny of Nvidia Corporate Leadership and Founder Dynamics</h3>
+<ul>
+<li><b>What happened</b>: An opinion piece analyzed Nvidia corporate leadership and founder dynamics regarding Jensen Huang.</li>
+<li><b>Why it matters</b>: Hardware governance affects long-term compute availability, but offers no direct implementation value.</li>
+<li><b>Hype check</b>: Speculative commentary rather than an engineering development.</li>
+<li><b>Verdict</b>: Ignore</li>
+<li><b>Your angle</b>: No technical leverage for automation or data engineering stacks.</li>
+<li><b>Source</b>: <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth">Jensen Huang and the dark side of the founder myth (The Verge AI)</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li>Automated print order webhook handler with offloaded task dispatch.</li>
-<li>Solves sluggish, blocking endpoints by immediately ingesting external requests and offloading long-running file generation or validation.</li>
-<li>Free to try using FastAPI and Python standard libraries locally.</li>
-<li>Builds non-blocking API design, request integrity verification, and asynchronous task decoupling skills.</li>
+<li><b>What it is</b>: Event-driven local file processing worker using Python directory change events instead of fixed-interval polling.</li>
+<li><b>Problem it solves</b>: Ingestion bottlenecks when handling digital assets or print job cards dropped into folders.</li>
+<li><b>Free to try</b>: Completely free; runs locally using standard Python libraries or file watching tools.</li>
+<li><b>Skill gained</b>: Systems engineering fundamentals including asynchronous inputs, file locking, and process decoupling.</li>
 </ul>
-<h2>Learning Moment: FastAPI in production</h2>
+<h2>Learning Moment: Queues and Event-Driven Design</h2>
 <ul>
-<li>Dependency injection (`Depends`) cleanly executes requirements like authentication or database sessions before routes run and manages cleanup automatically.</li>
-<li>Background tasks (`BackgroundTasks`) prevent long operations from delaying responses by returning immediate 200 confirmations while work runs asynchronously.</li>
-<li>Authentication utilities like `APIKeyHeader` centralize security into reusable dependencies rather than cluttering route logic.</li>
-<li>Separation of concerns ensures fast response times, explicit security boundaries, and modular testability.</li>
-<li><b>Example:</b> A print shop scanner webhook route uses an API key dependency for security, logs the photo intake to the database, appends a background task to run vision parsing and Google Sheets updates, and immediately returns a receipt confirmation.</li>
+<li>Synchronous workflows stall or fail entirely if a downstream dependency crashes or runs slowly.</li>
+<li>Event-driven architecture decouples publishers and consumers by emitting state-change events into a durable queue.</li>
+<li>Queues act as shock absorbers to handle traffic spikes, manage third-party outages, and isolate disparate services.</li>
+<li><b>Example:</b> In job card print automation, an upload endpoint accepts a payload, puts the job into a queue, and returns success immediately, leaving parsing, logging, and spooling to a background consumer.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Document your job card print automation on GitHub framed as a decoupled physical intake service rather than a simple script.</li>
-<li>Highlight input validation, immediate client responses, downstream task offloading, and physical hardware failure handling to showcase production reliability.</li>
+<li>Document the reliability and resilience decisions of your job card automation rather than focusing only on the vision model used.</li>
+<li>Explain how your architecture isolates mobile uploads from downstream print spooling, manages API timeouts, and captures edge cases to stand out to interviewers.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Build a standalone FastAPI script with a protected endpoint that schedules a background task and returns an immediate response.</p>
+<p>Build a 20-minute Python script demonstrating a producer-consumer pattern using threading and the standard queue module.</p>
 <ul>
-<li>☐ Create a standalone Python script using FastAPI and its test client.</li>
-<li>☐ Define an endpoint protected by an API key header dependency using `Depends`.</li>
-<li>☐ Schedule a background task function using `BackgroundTasks` that prints a completion log.</li>
-<li>☐ Return an immediate JSON response confirming receipt to the client.</li>
+<li>☐ Set up a Python script importing `queue` and `threading`.</li>
+<li>☐ Create a thread-safe queue instance.</li>
+<li>☐ Implement a producer thread that pushes five simulated print tasks into the queue.</li>
+<li>☐ Implement a consumer thread that pulls tasks from the queue, simulates work, and calls `task_done`.</li>
+<li>☐ Run the script and verify that all tasks process and complete successfully.</li>
 </ul>
