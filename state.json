@@ -1,13 +1,6 @@
 {
- "curriculum_index": 79,
+ "curriculum_index": 80,
  "seen": [
-  "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-  "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-  "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-  "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-  "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/",
-  "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
   "https://www.theverge.com/policy/1036749/trump-ai-chip-data-center-us-philippines-pax-silica",
   "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang",
   "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
@@ -400,10 +393,16 @@
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
   "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "https://www.theverge.com/features/1055139/no-human-in-the-loop"
  ],
  "missions": [
-  "Write a Python script that securely loads configuration via environment variables with validation.",
   "Write a Python function that wraps model calls and logs prompt metadata and latency to a J.S.O.N. lines file.",
   "Write a Python script calculating token costs and savings with simulated prompt caching discounts.",
   "Create a local docker-compose setup combining FastAPI and Caddy.",
@@ -432,10 +431,10 @@
   "Write a Python script using SQLite to compare query plans between an unindexed table scan and an indexed search.",
   "Write a Python script using SQLite to create and query a basic star schema with customer and stock dimensions around an order fact table.",
   "Write a FastAPI endpoint using Depends for API key authentication and BackgroundTasks to run a post-response logging function.",
-  "Write a Python script implementing a threaded producer consumer queue using the standard queue library."
+  "Write a Python script implementing a threaded producer consumer queue using the standard queue library.",
+  "Write a Python script that validates the presence of an environment variable and masks the secret during logging."
  ],
  "opportunities": [
-  "Local SQLite data charting and visualization",
   "Structured local L.L.M. trace wrapper logging",
   "Automated document line item database extraction pipeline",
   "Automated FastAPI Webhook Validation Microservice Architecture",
@@ -464,6 +463,7 @@
   "Automated query performance tracing worker",
   "Browser-based SQLite data intake and cleaning interface",
   "Automated print order webhook handler",
-  "Event driven file ingestion background worker"
+  "Event driven file ingestion background worker",
+  "Automated git pre-commit secrets audit worker"
  ]
 }

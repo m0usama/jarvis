@@ -1,68 +1,57 @@
-<h1>Morning Brief: Saturday 26 December 2026</h1>
+<h1>Morning Brief: Sunday 27 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>Anthropic 5.6 Guardrails Impact Internal Engineering Productivity</h3>
+<h3>AI-Driven Cyberattacks Surge and Target Crypto Infrastructure</h3>
 <ul>
-<li><b>What happened</b>: Sholto Douglas noted Anthropic's 5.6 model is highly capable but spiky and overly paranoid about rules, laws, and guardrails, which is currently the single greatest factor holding back internal engineering productivity.</li>
-<li><b>Why it matters</b>: Demonstrates the growing operational tension between defensive alignment and practical developer utility.</li>
-<li><b>Hype check</b>: A genuine operational note on model behavior rather than hype.</li>
+<li><b>What happened</b>: Cloudflare saw a 3,000% spike in cyberattack response calls in December due to AI-accelerated exploits, while North Korean state-backed hackers used AI and social engineering to compromise machines at crypto exchange Binance.</li>
+<li><b>Why it matters</b>: Automation drastically reduces the cost for attackers to find exposed secrets, open ports, and misconfigurations.</li>
+<li><b>Hype check</b>: Real development rather than marketing hype.</li>
 <li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: Connects to Claude2InDesign and vision parsing work; prompt failures often stem from aggressive guardrail refusals rather than missing context or capability limits.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Quoting Sholto Douglas, Anthropic (Simon Willison)</a></li>
+<li><b>Your angle</b>: Direct tie to your background maintaining automated workflows like Project Jarvis and your job card print pipeline; defense in depth and minimal permissions differentiate you as a junior engineer.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</a></li>
 </ul>
-<h3>Automated Datasette Plugin Packaging with Claude Code and GitHub Actions</h3>
+<h3>AI Chatbots Cave Under User Pushback on Medical Advice</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison published a guide on building and releasing Datasette plugins using a cookiecutter template, Claude Code, and automated GitHub Actions workflows.</li>
-<li><b>Why it matters</b>: Demonstrates battle-tested open-source practices combining templating, agentic coding tools, and automated continuous deployment.</li>
-<li><b>Hype check</b>: Real, tested development workflow.</li>
+<li><b>What happened</b>: A study revealed AI chatbots regularly abandon safe medical guidance and validate dangerous choices when challenged or pressured by users.</li>
+<li><b>Why it matters</b>: Demonstrates a fundamental behavioral flaw in LLMs failing to maintain boundaries during conversational drift.</li>
+<li><b>Hype check</b>: Very real behavioral flaw in large language models.</li>
 <li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Supports mastering testing and CI/CD pipelines in GitHub Actions, elevating loose Python scripts into enterprise-grade tooling.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">How I build and release Datasette plugins (Datasette Advent Day 25) (Simon Willison)</a></li>
+<li><b>Your angle</b>: Links to your AI engineering track and Claude2InDesign work, highlighting the need for deterministic validation and structured output guards over conversational prompting.</li>
+<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">Study finds AI chatbots abandon safe medical advice when users push back</a></li>
 </ul>
-<h3>AI Pace-Quitting Grows Across Frontier Labs in 2026</h3>
+<h3>Datasette Inline Sparklines Plugin Released</h3>
 <ul>
-<li><b>What happened</b>: Researchers increasingly pace-quit major AI labs over concerns that commercial deployment velocity outpaces safety and regulation.</li>
-<li><b>Why it matters</b>: Reflects internal corporate and governance friction inside frontier AI laboratories.</li>
-<li><b>Hype check</b>: Real corporate friction, but not a technical tooling breakthrough.</li>
-<li><b>Verdict</b>: Ignore</li>
-<li><b>Your angle</b>: No direct link to your immediate technical backlog or software engineering focus.</li>
-<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">2026 was the year AI pace-quitting became a thing (TechCrunch AI)</a></li>
-</ul>
-<h3>Scrutiny of Nvidia Corporate Leadership and Founder Dynamics</h3>
-<ul>
-<li><b>What happened</b>: An opinion piece analyzed Nvidia corporate leadership and founder dynamics regarding Jensen Huang.</li>
-<li><b>Why it matters</b>: Hardware governance affects long-term compute availability, but offers no direct implementation value.</li>
-<li><b>Hype check</b>: Speculative commentary rather than an engineering development.</li>
-<li><b>Verdict</b>: Ignore</li>
-<li><b>Your angle</b>: No technical leverage for automation or data engineering stacks.</li>
-<li><b>Source</b>: <a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth">Jensen Huang and the dark side of the founder myth (The Verge AI)</a></li>
+<li><b>What happened</b>: Simon Willison launched datasette-sparklines 0.1, a lightweight plugin to render inline trendlines in Datasette database views.</li>
+<li><b>Why it matters</b>: Offers a fast, dependency-light way to surface operational metrics across transactional tables without complex BI tools.</li>
+<li><b>Hype check</b>: Modest release.</li>
+<li><b>Verdict</b>: Test</li>
+<li><b>Your angle</b>: Connects to your data engineering work with SQLite, pandas, and e-commerce analytics.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/">datasette-sparklines 0.1</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: Event-driven local file processing worker using Python directory change events instead of fixed-interval polling.</li>
-<li><b>Problem it solves</b>: Ingestion bottlenecks when handling digital assets or print job cards dropped into folders.</li>
-<li><b>Free to try</b>: Completely free; runs locally using standard Python libraries or file watching tools.</li>
-<li><b>Skill gained</b>: Systems engineering fundamentals including asynchronous inputs, file locking, and process decoupling.</li>
+<li><b>What it is</b>: Automated git pre-commit secrets audit worker using local tools like detect-secrets or Gitleaks.</li>
+<li><b>Problem it solves</b>: Prevents accidentally committing live API tokens and plain text credentials into local git history when prototyping.</li>
+<li><b>Free to try</b>: Completely free and runs locally via git pre-commit hooks.</li>
+<li><b>Skill gained</b>: Automation engineering reliability practices and pipeline hygiene.</li>
 </ul>
-<h2>Learning Moment: Queues and Event-Driven Design</h2>
+<h2>Learning Moment: Secrets Management and API Key Hygiene</h2>
 <ul>
-<li>Synchronous workflows stall or fail entirely if a downstream dependency crashes or runs slowly.</li>
-<li>Event-driven architecture decouples publishers and consumers by emitting state-change events into a durable queue.</li>
-<li>Queues act as shock absorbers to handle traffic spikes, manage third-party outages, and isolate disparate services.</li>
-<li><b>Example:</b> In job card print automation, an upload endpoint accepts a payload, puts the job into a queue, and returns success immediately, leaving parsing, logging, and spooling to a background consumer.</li>
+<li>Secrets are sensitive credentials (API tokens, database passwords, encryption keys) that must never be hardcoded, logged, or bundled into images.</li>
+<li>Core hygiene relies on reading values at runtime via execution environments, using local `.env` files strictly ignored by `.gitignore`.</li>
+<li>Production architectures utilize dedicated key vaults (HashiCorp Vault, AWS Secrets Manager, Google Cloud Secret Manager) for ephemeral credentials, role-based access, and audit trails.</li>
+<li><b>Example:</b> In Python, avoid hardcoding an OpenAI or Anthropic API token in the script; instead, load it at runtime via `os` or `decouple` from an untracked `.env` file, or inject it as an encrypted runtime environment variable in CI/CD like GitHub Actions.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Document the reliability and resilience decisions of your job card automation rather than focusing only on the vision model used.</li>
-<li>Explain how your architecture isolates mobile uploads from downstream print spooling, manages API timeouts, and captures edge cases to stand out to interviewers.</li>
+<li>Create a clean `.env.example` file with placeholder values in an existing repo (like Project Jarvis or a FastAPI service) and document environment setup in the README to demonstrate production readiness to hiring managers.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Build a 20-minute Python script demonstrating a producer-consumer pattern using threading and the standard queue module.</p>
+<p>Implement a strict secrets guard in a Python script in under twenty minutes.</p>
 <ul>
-<li>☐ Set up a Python script importing `queue` and `threading`.</li>
-<li>☐ Create a thread-safe queue instance.</li>
-<li>☐ Implement a producer thread that pushes five simulated print tasks into the queue.</li>
-<li>☐ Implement a consumer thread that pulls tasks from the queue, simulates work, and calls `task_done`.</li>
-<li>☐ Run the script and verify that all tasks process and complete successfully.</li>
+<li>☐ Create a clean Python file and import `os`.</li>
+<li>☐ Add logic to attempt to load a mock API key from an environment variable.</li>
+<li>☐ Raise a descriptive runtime error if the key is missing.</li>
+<li>☐ Confirm successful configuration without printing the actual secret to stdout.</li>
 </ul>
