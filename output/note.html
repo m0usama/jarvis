@@ -1,57 +1,67 @@
-<h1>Morning Brief: Sunday 27 December 2026</h1>
+<h1>Morning Brief: Monday 28 December 2026</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>AI-Driven Cyberattacks Surge and Target Crypto Infrastructure</h3>
+<h3>State of Agentic Engineering</h3>
 <ul>
-<li><b>What happened</b>: Cloudflare saw a 3,000% spike in cyberattack response calls in December due to AI-accelerated exploits, while North Korean state-backed hackers used AI and social engineering to compromise machines at crypto exchange Binance.</li>
-<li><b>Why it matters</b>: Automation drastically reduces the cost for attackers to find exposed secrets, open ports, and misconfigurations.</li>
-<li><b>Hype check</b>: Real development rather than marketing hype.</li>
-<li><b>Verdict</b>: Learn</li>
-<li><b>Your angle</b>: Direct tie to your background maintaining automated workflows like Project Jarvis and your job card print pipeline; defense in depth and minimal permissions differentiate you as a junior engineer.</li>
-<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</a></li>
+<li><b>What happened:</b> Simon Willison highlighted Armin Ronacher's review on agentic engineering and shared concerns about the widening gap between engineers using agents and those opting out.</li>
+<li><b>Why it matters:</b> As models join developer loops, engineering roles shift toward system design, constraints, and architecture.</li>
+<li><b>Hype check:</b> This is a real philosophical and practical shift rather than marketing hype.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Applies directly to Project Jarvis and Claude to InDesign by treating LLMs as core execution engines with structured tool calling and guardrails rather than interactive chatbots.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">Endings and Beginnings</a></li>
 </ul>
-<h3>AI Chatbots Cave Under User Pushback on Medical Advice</h3>
+<h3>Coding Agents and Technical Debt</h3>
 <ul>
-<li><b>What happened</b>: A study revealed AI chatbots regularly abandon safe medical guidance and validate dangerous choices when challenged or pressured by users.</li>
-<li><b>Why it matters</b>: Demonstrates a fundamental behavioral flaw in LLMs failing to maintain boundaries during conversational drift.</li>
-<li><b>Hype check</b>: Very real behavioral flaw in large language models.</li>
-<li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Links to your AI engineering track and Claude2InDesign work, highlighting the need for deterministic validation and structured output guards over conversational prompting.</li>
-<li><b>Source</b>: <a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">Study finds AI chatbots abandon safe medical advice when users push back</a></li>
+<li><b>What happened:</b> Simon Willison discussed an interview with Colin Percival, noting that coding agents have drastically lowered his tolerance for technical debt.</li>
+<li><b>Why it matters:</b> Fixing messy code and writing tests is significantly faster now, shifting software craftsmanship away from taking shortcuts.</li>
+<li><b>Hype check:</b> Represents a genuine change in day-to-day software maintenance speed.</li>
+<li><b>Verdict:</b> Learn.</li>
+<li><b>Your angle:</b> Applies to your job card print automation pipeline; use coding workflows to refactor modular Python and enforce strict type hints so pipelines do not break.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">You Can't Force People to Fix Things: An Interview with Colin Percival</a></li>
 </ul>
-<h3>Datasette Inline Sparklines Plugin Released</h3>
+<h3>Google Adds Guardrails to Gemini Cryptography</h3>
 <ul>
-<li><b>What happened</b>: Simon Willison launched datasette-sparklines 0.1, a lightweight plugin to render inline trendlines in Datasette database views.</li>
-<li><b>Why it matters</b>: Offers a fast, dependency-light way to surface operational metrics across transactional tables without complex BI tools.</li>
-<li><b>Hype check</b>: Modest release.</li>
-<li><b>Verdict</b>: Test</li>
-<li><b>Your angle</b>: Connects to your data engineering work with SQLite, pandas, and e-commerce analytics.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/">datasette-sparklines 0.1</a></li>
+<li><b>What happened:</b> Google is introducing guardrails to stop Gemini models from generating code that weakens cryptography.</li>
+<li><b>Why it matters:</b> Providers face pressure to stop AI code generation from introducing security risks and vulnerabilities.</li>
+<li><b>Hype check:</b> Model outputs cannot be blindly trusted in secure environments regardless of safety policy framing.</li>
+<li><b>Verdict:</b> Test.</li>
+<li><b>Your angle:</b> Relevant to your FastAPI and API integration work; implement strict schema validation and manual verification rather than trusting generated backend logic.</li>
+<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</a></li>
+</ul>
+<h3>Asia-Pacific Faces Rising Cyber Threats</h3>
+<ul>
+<li><b>What happened:</b> The Asia-Pacific region ended 2026 on high alert after a suspected AI-assisted attack on China's payment sector and major data breaches.</li>
+<li><b>Why it matters:</b> Highlights the rising threat of automated, intelligent attack vectors targeting high-volume financial infrastructure.</li>
+<li><b>Hype check:</b> The report lacks specific architectural details on the attack mechanisms.</li>
+<li><b>Verdict:</b> Ignore for now until technical post-mortems appear.</li>
+<li><b>Your angle:</b> Reenforces the need to validate incoming webhook payloads and sanitize inputs in automated business pipelines.</li>
+<li><b>Source:</b> <a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">Asia-Pacific ends 2026 on high cyber alert</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: Automated git pre-commit secrets audit worker using local tools like detect-secrets or Gitleaks.</li>
-<li><b>Problem it solves</b>: Prevents accidentally committing live API tokens and plain text credentials into local git history when prototyping.</li>
-<li><b>Free to try</b>: Completely free and runs locally via git pre-commit hooks.</li>
-<li><b>Skill gained</b>: Automation engineering reliability practices and pipeline hygiene.</li>
+<li><b>What it is:</b> Automated static configuration exporter that compiles static data into pre-built JSON or SQLite artifacts during builds.</li>
+<li><b>Problem it solves:</b> Eliminates fragile runtime database queries, reduces database load, cuts latency, and protects against network outages.</li>
+<li><b>Free to try:</b> Yes, entirely free using standard Python.</li>
+<li><b>Skill gained:</b> Production deployment architecture, caching strategies, and reliable system design.</li>
 </ul>
-<h2>Learning Moment: Secrets Management and API Key Hygiene</h2>
+<h2>Learning Moment: Logging, Tracing, and Observability for LLM Applications</h2>
 <ul>
-<li>Secrets are sensitive credentials (API tokens, database passwords, encryption keys) that must never be hardcoded, logged, or bundled into images.</li>
-<li>Core hygiene relies on reading values at runtime via execution environments, using local `.env` files strictly ignored by `.gitignore`.</li>
-<li>Production architectures utilize dedicated key vaults (HashiCorp Vault, AWS Secrets Manager, Google Cloud Secret Manager) for ephemeral credentials, role-based access, and audit trails.</li>
-<li><b>Example:</b> In Python, avoid hardcoding an OpenAI or Anthropic API token in the script; instead, load it at runtime via `os` or `decouple` from an untracked `.env` file, or inject it as an encrypted runtime environment variable in CI/CD like GitHub Actions.</li>
+<li>LLM apps fail differently than traditional backends; they can return an HTTP 200 while hallucinating schemas or burning tokens.</li>
+<li>Observability requires capturing inputs, tool calls, raw model outputs, latency, and token consumption for every run.</li>
+<li>Tracing links an execution chain across discrete steps under a unique identifier to systematically debug regressions, costs, and latency shifts.</li>
+<li><b>Example:</b> A customer email pipeline extracts an order number, queries SQL for job status, and drafts an update; tracing records the exact extraction prompt, query latency, and final response tokens to pinpoint where an error occurred.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Create a clean `.env.example` file with placeholder values in an existing repo (like Project Jarvis or a FastAPI service) and document environment setup in the README to demonstrate production readiness to hiring managers.</li>
+<li>Frame your Redo Print and Design placement as business systems automation rather than administrative support or basic design assistance.</li>
+<li>Highlight the job card print automation and Claude to InDesign pipelines to show how you integrated vision models and APIs to solve operational throughput constraints.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Implement a strict secrets guard in a Python script in under twenty minutes.</p>
+<p>Write a Python script that implements structured execution tracing for a multi-step workflow.</p>
 <ul>
-<li>☐ Create a clean Python file and import `os`.</li>
-<li>☐ Add logic to attempt to load a mock API key from an environment variable.</li>
-<li>☐ Raise a descriptive runtime error if the key is missing.</li>
-<li>☐ Confirm successful configuration without printing the actual secret to stdout.</li>
+<li>☐ Create a Python script that generates a unique execution identifier for a workflow run</li>
+<li>☐ Implement two mock processing steps that execute sequentially</li>
+<li>☐ Record the inputs, latency, and outputs of both mock steps into a structured dictionary</li>
+<li>☐ Write the collected telemetry data out to a local JSON log file</li>
 </ul>
