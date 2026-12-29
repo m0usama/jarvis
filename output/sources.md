@@ -1,12 +1,14 @@
-# Sources for 2026-12-28 (full)
+# Sources for 2026-12-29 (basic)
 
-Learning concept: Logging, tracing and observability for LLM apps
+Learning concept: Prompt caching, token budgets and cost control
 
-- [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) (TechCrunch AI, 27 Dec 22:15 UTC)
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) (TechCrunch AI, 27 Dec 19:32 UTC)
-- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) (TechCrunch AI, 27 Dec 17:00 UTC)
-- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) (Simon Willison, 27 Dec 12:25 UTC)
-- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) (Simon Willison, 27 Dec 11:54 UTC)
-- [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) (Simon Willison, 27 Dec 10:05 UTC)
+- [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/) (TechCrunch AI, 28 Dec 22:30 UTC)
+- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) (TechCrunch AI, 28 Dec 21:27 UTC)
+- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) (TechCrunch AI, 28 Dec 20:33 UTC)
+- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (GitHub Blog, 28 Dec 16:00 UTC)
+- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) (The Verge AI, 28 Dec 10:13 UTC)
+- [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/) (Ars Technica, 28 Dec 13:00 UTC)
+- [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) (The Verge AI, 28 Dec 08:00 UTC)
+- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) (The Verge AI, 28 Dec 07:30 UTC)
 
 Feeds that failed: Google DeepMind
