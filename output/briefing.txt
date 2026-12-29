@@ -1,5 +1,5 @@
 It's Tuesday the 29 of December. The full briefing could not be generated today, so here is the short version.
 
-Headlines from the last 24 hours. From TechCrunch AI: AI’s gift to workers in 2027 could be more security holes to patch. From TechCrunch AI: Can a word-guessing game keep AI under control?. From TechCrunch AI: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. From GitHub Blog: Re-architecting GitHub’s DNS: Building a simpler, more resilient stack. From The Verge AI: Trump refuses to sign tougher AI export control bill — but will let it become law. From Ars Technica: 2026 was the year that AI changed security forever.
+Headlines from the last 24 hours. From The Verge AI: Anthropic removes Claude feature that silently scanned your devices. From TechCrunch AI: AI’s gift to workers in 2027 could be more security holes to patch. From TechCrunch AI: Can a word-guessing game keep AI under control?. From TechCrunch AI: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. From GitHub Blog: Re-architecting GitHub’s DNS: Building a simpler, more resilient stack. From The Verge AI: Trump refuses to sign tougher AI export control bill — but will let it become law.
 
 That's everything for now.
