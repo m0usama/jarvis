@@ -1,5 +1,5 @@
-It's Tuesday the 29 of December. The full briefing could not be generated today, so here is the short version.
+It's Wednesday the 30 of December. The full briefing could not be generated today, so here is the short version.
 
-Headlines from the last 24 hours. From The Verge AI: Claude’s office suite is a logical step toward workplace slopification. From The Verge AI: A guide to Congress’ big plans for Big Tech. From The Verge AI: Anthropic removes Claude feature that silently scanned your devices. From TechCrunch AI: AI’s gift to workers in 2027 could be more security holes to patch. From TechCrunch AI: Can a word-guessing game keep AI under control?. From TechCrunch AI: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027.
+Headlines from the last 24 hours. From Simon Willison: Jarvis. From Simon Willison: Quoting Amos Wenger. From TechCrunch AI: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture. From TechCrunch AI: We dug, we pestered, we published: our favorite scoops of 2026. From The Verge AI: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work. From Simon Willison: Datasette video advent calendar retrospective.
 
 That's everything for now.
