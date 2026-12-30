@@ -2,6 +2,7 @@
 
 Learning concept: Prompt caching, token budgets and cost control
 
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) (The Verge AI, 30 Dec 06:00 UTC)
 - [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) (Simon Willison, 30 Dec 01:28 UTC)
 - [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) (Simon Willison, 30 Dec 01:19 UTC)
 - [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) (TechCrunch AI, 30 Dec 00:02 UTC)
@@ -11,4 +12,5 @@ Learning concept: Prompt caching, token budgets and cost control
 - [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/) (TechCrunch AI, 29 Dec 20:15 UTC)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (GitHub Blog, 29 Dec 16:00 UTC)
 - [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) (The Verge AI, 29 Dec 08:57 UTC)
-- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) (The Verge AI, 29 Dec 08:00 UTC)
+
+Feeds that failed: Google DeepMind
