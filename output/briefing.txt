@@ -1,5 +1,5 @@
 It's Wednesday the 30 of December. The full briefing could not be generated today, so here is the short version.
 
-Headlines from the last 24 hours. From Simon Willison: Jarvis. From Simon Willison: Quoting Amos Wenger. From TechCrunch AI: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture. From TechCrunch AI: We dug, we pestered, we published: our favorite scoops of 2026. From The Verge AI: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work. From Simon Willison: Datasette video advent calendar retrospective.
+Headlines from the last 24 hours. From The Verge AI: The year AI hacked it all. From The Verge AI: Google pulls yet another Pixel AI feature that it hyped at launch. From Simon Willison: Jarvis. From Simon Willison: Quoting Amos Wenger. From TechCrunch AI: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture. From TechCrunch AI: We dug, we pestered, we published: our favorite scoops of 2026.
 
 That's everything for now.
