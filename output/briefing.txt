@@ -1,5 +1,5 @@
 It's Thursday the 31 of December. The full briefing could not be generated today, so here is the short version.
 
-Headlines from the last 24 hours. From GitHub Blog: Coding agents, automation, and Git under the hood: Top blog posts of 2026. From TechCrunch AI: How to get the AI pop-ups in your Google Docs to go away. From The Verge AI: Google’s Gemini AI code breach is being investigated by the FBI. From The Verge AI: Nvidia funded an explosion of AI companies — now it might leave them hanging. From Simon Willison: Quoting Helen Toner. From The Verge AI: The year AI hacked it all.
+Headlines from the last 24 hours. From The Verge AI: 2026’s biggest power play. From GitHub Blog: Coding agents, automation, and Git under the hood: Top blog posts of 2026. From TechCrunch AI: How to get the AI pop-ups in your Google Docs to go away. From The Verge AI: Google’s Gemini AI code breach is being investigated by the FBI. From The Verge AI: Nvidia funded an explosion of AI companies — now it might leave them hanging. From Simon Willison: Quoting Helen Toner.
 
 That's everything for now.
