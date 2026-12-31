@@ -1,14 +1,10 @@
-# Sources for 2026-12-30 (basic)
+# Sources for 2026-12-31 (basic)
 
 Learning concept: Prompt caching, token budgets and cost control
 
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (GitHub Blog, 30 Dec 16:00 UTC)
+- [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) (TechCrunch AI, 30 Dec 15:27 UTC)
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) (The Verge AI, 30 Dec 09:28 UTC)
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) (The Verge AI, 30 Dec 08:00 UTC)
 - [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) (Simon Willison, 30 Dec 12:44 UTC)
 - [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) (The Verge AI, 30 Dec 07:00 UTC)
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) (The Verge AI, 30 Dec 06:00 UTC)
-- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) (Simon Willison, 30 Dec 01:28 UTC)
-- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) (Simon Willison, 30 Dec 01:19 UTC)
-- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) (TechCrunch AI, 30 Dec 00:02 UTC)
-- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/) (TechCrunch AI, 29 Dec 23:23 UTC)
-- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) (The Verge AI, 29 Dec 17:44 UTC)
-- [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/) (TechCrunch AI, 29 Dec 20:15 UTC)
-- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (GitHub Blog, 29 Dec 16:00 UTC)
