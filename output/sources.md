@@ -8,5 +8,3 @@ Learning concept: Prompt caching, token budgets and cost control
 - [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) (The Verge AI, 30 Dec 09:28 UTC)
 - [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) (The Verge AI, 30 Dec 08:00 UTC)
 - [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) (Simon Willison, 30 Dec 12:44 UTC)
-
-Feeds that failed: Google DeepMind
