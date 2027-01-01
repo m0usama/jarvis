@@ -1,12 +1,6 @@
 {
- "curriculum_index": 81,
+ "curriculum_index": 82,
  "seen": [
-  "https://openai.com/index/the-silent-consensus",
-  "https://openai.com/index/research-acceleration-jagged-frontier",
-  "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-  "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-  "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-  "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
   "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
   "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
   "https://simonwillison.net/2026/Nov/19/postgresql-19/",
@@ -400,10 +394,15 @@
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
   "https://simonwillison.net/2026/Dec/27/git-repos-static/",
   "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-  "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+  "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
  ],
  "missions": [
-  "Write a Python script calculating token costs and savings with simulated prompt caching discounts.",
   "Create a local docker-compose setup combining FastAPI and Caddy.",
   "Write a Python script using Pydantic to validate structured JSON outputs.",
   "Write a Python script using regular expressions to detect prompt injection phrases in incoming text.",
@@ -432,10 +431,10 @@
   "Write a FastAPI endpoint using Depends for API key authentication and BackgroundTasks to run a post-response logging function.",
   "Write a Python script implementing a threaded producer consumer queue using the standard queue library.",
   "Write a Python script that validates the presence of an environment variable and masks the secret during logging.",
-  "Write a Python script that records execution timing, inputs, and outputs across a multi-step task to a structured JSON log."
+  "Write a Python script that records execution timing, inputs, and outputs across a multi-step task to a structured JSON log.",
+  "Write a Python script that calculates token counts and enforces a strict token budget threshold."
  ],
  "opportunities": [
-  "Automated document line item database extraction pipeline",
   "Automated FastAPI Webhook Validation Microservice Architecture",
   "Automated supplier price list data extraction pipeline",
   "FastAPI request validation with Pydantic",
@@ -464,6 +463,7 @@
   "Automated print order webhook handler",
   "Event driven file ingestion background worker",
   "Automated git pre-commit secrets audit worker",
-  "Automated static configuration pipeline exporter"
+  "Automated static configuration pipeline exporter",
+  "Client-Side Document Preflight Validator"
  ]
 }

@@ -1,10 +1,10 @@
-# Sources for 2026-12-31 (basic)
+# Sources for 2027-01-01 (full)
 
 Learning concept: Prompt caching, token budgets and cost control
 
+- [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) (Simon Willison, 01 Jan 01:39 UTC)
+- [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/) (Simon Willison, 31 Dec 23:47 UTC)
+- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison, 31 Dec 23:33 UTC)
+- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) (TechCrunch AI, 31 Dec 19:27 UTC)
+- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) (TechCrunch AI, 31 Dec 18:30 UTC)
 - [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) (The Verge AI, 31 Dec 07:00 UTC)
-- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (GitHub Blog, 30 Dec 16:00 UTC)
-- [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) (TechCrunch AI, 30 Dec 15:27 UTC)
-- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) (The Verge AI, 30 Dec 09:28 UTC)
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) (The Verge AI, 30 Dec 08:00 UTC)
-- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) (Simon Willison, 30 Dec 12:44 UTC)

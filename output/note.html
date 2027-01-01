@@ -1,13 +1,59 @@
-<h1>Morning Brief: Thursday 31 December 2026</h1>
+<h1>Morning Brief: Friday 1 January 2027</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
-<h2>Headlines (the last 24 hours)</h2>
-<p>The full briefing could not be generated today.</p>
+<h2>Top Stories</h2>
+<h3>unkernel: Linux Kernel Compiled to WebAssembly</h3>
 <ul>
-<li><b>The Verge AI:</b> <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">2026’s biggest power play</a></li>
-<li><b>GitHub Blog:</b> <a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/">Coding agents, automation, and Git under the hood: Top blog posts of 2026</a></li>
-<li><b>TechCrunch AI:</b> <a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">How to get the AI pop-ups in your Google Docs to go away</a></li>
-<li><b>The Verge AI:</b> <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">Google’s Gemini AI code breach is being investigated by the FBI</a></li>
-<li><b>The Verge AI:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">Nvidia funded an explosion of AI companies — now it might leave them hanging</a></li>
-<li><b>Simon Willison:</b> <a href="https://simonwillison.net/2026/Dec/30/helen-toner/">Quoting Helen Toner</a></li>
+<li><b>What happened</b>: Pooya Parsa launched unkernel, compiling a genuine Linux kernel directly to WebAssembly to boot POSIX-like environments inside browsers or edge runtimes.</li>
+<li><b>Why it matters</b>: Enables lightweight, local execution without traditional containerisation or cloud virtual machines.</li>
+<li><b>Hype check</b>: Highly credible given Parsa’s background with the UnJS ecosystem.</li>
+<li><b>Verdict</b>: Test.</li>
+<li><b>Your angle</b>: Connects to your browser-based tools in JavaScript/React and your goals in Linux, containers, and systems programming boundaries.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/31/unkernel/">unkernel (Simon Willison)</a></li>
+</ul>
+<h3>SpaceX Super Intelligence Releases Grok 5 and River-1-Base</h3>
+<ul>
+<li><b>What happened</b>: Frontier labs launched Grok 5 and River-1-Base with minimal technical documentation beyond launch claims.</li>
+<li><b>Why it matters</b>: Highlights the rapid pace of foundation model announcements.</li>
+<li><b>Hype check</b>: Heavy marketing hype until independent benchmarks and evaluation datasets arrive.</li>
+<li><b>Verdict</b>: Ignore.</li>
+<li><b>Your angle</b>: Reinforces discipline in LLM tooling to avoid jumping at every new checkpoint without strict eval harnesses and price-to-performance testing.</li>
+<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Grok 5 and River-1-Base (Simon Willison)</a></li>
+</ul>
+<h3>Meta's $27 Billion AI Data Centre Scale</h3>
+<ul>
+<li><b>What happened</b>: Meta is constructing a $27 billion data centre in Louisiana projected to use three times the electricity of New Orleans, requiring three new gas plants.</li>
+<li><b>Why it matters</b>: Demonstrates the physical infrastructure, capital, and energy constraints limiting large-scale compute.</li>
+<li><b>Hype check</b>: Undeniable physical reality of utility-scale energy demand.</li>
+<li><b>Verdict</b>: Learn.</li>
+<li><b>Your angle</b>: Highlights the necessity of token efficiency, caching, and cost control for Project Jarvis and operational automation workflows.</li>
+<li><b>Source</b>: <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">2026’s biggest power play (The Verge AI)</a></li>
+</ul>
+<h2>Automation Opportunity</h2>
+<ul>
+<li><b>What it is</b>: Client-Side Document Preflight Validator built with client-side JavaScript.</li>
+<li><b>Problem it solves</b>: Prevents downstream print failures (e.g., Claude2InDesign) and avoids burning compute/API costs on invalid input files.</li>
+<li><b>Free to try</b>: Yes, completely free to implement inside internal interfaces.</li>
+<li><b>Skill gained</b>: Defensive API integration and front-end preflight validation.</li>
+</ul>
+<h2>Learning Moment: prompt caching, token budgets, and cost control</h2>
+<ul>
+<li>Incurring full input/output costs repeatedly across agent loops or identical system prompts causes unnecessary financial waste and latency.</li>
+<li>Prompt caching stores static prefix token activations in memory, reducing latency by up to 80% and slashing token costs.</li>
+<li>Prompts must be ordered with static elements (tool definitions, system instructions) first, and dynamic variables at the end.</li>
+<li>Token budgets enforce programmatic, deterministic hard limits on inputs and outputs to stop hallucinations and bound operational expenses.</li>
+<li><b>Example:</b> A background worker extracting invoice summaries programmatically truncates or rejects inputs over 5,000 tokens and enforces a strict 200-token generation ceiling to terminate infinite loops.</li>
+</ul>
+<h2>Career Move</h2>
+<ul>
+<li>Frame the Job Card print automation project as a resilient, low-overhead edge automation case study on your GitHub and CV.</li>
+<li>Emphasise designing around free-tier API constraints, strict input validation, and zero-cost background logging rather than presenting it as a toy demo.</li>
+</ul>
+<h2>Today's Mission</h2>
+<p>Build a standalone Python script to defensively estimate, validate, and budget token usage against fixed cost thresholds.</p>
+<ul>
+<li>☐ Create a standalone Python script with a function that takes a text string input.</li>
+<li>☐ Implement an estimation of the token count using character length or a lightweight counter.</li>
+<li>☐ Validate the count against a strict threshold of 500 tokens and raise a clear error if exceeded.</li>
+<li>☐ Return a structured dictionary with the text, token count, and estimated cost calculated from a fixed per-thousand-token rate.</li>
 </ul>
