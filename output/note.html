@@ -1,59 +1,58 @@
-<h1>Morning Brief: Friday 1 January 2027</h1>
+<h1>Morning Brief: Saturday 2 January 2027</h1>
 <h2>Weather</h2>
 <p>{{WEATHER}}</p>
 <h2>Top Stories</h2>
-<h3>unkernel: Linux Kernel Compiled to WebAssembly</h3>
+<h3>2026 in LLMs: The Year of Tools in a Loop</h3>
 <ul>
-<li><b>What happened</b>: Pooya Parsa launched unkernel, compiling a genuine Linux kernel directly to WebAssembly to boot POSIX-like environments inside browsers or edge runtimes.</li>
-<li><b>Why it matters</b>: Enables lightweight, local execution without traditional containerisation or cloud virtual machines.</li>
-<li><b>Hype check</b>: Highly credible given Parsa’s background with the UnJS ecosystem.</li>
-<li><b>Verdict</b>: Test.</li>
-<li><b>Your angle</b>: Connects to your browser-based tools in JavaScript/React and your goals in Linux, containers, and systems programming boundaries.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/31/unkernel/">unkernel (Simon Willison)</a></li>
+<li><b>What happened:</b> Simon Willison reflected on 2026 as the year of "tools in a loop," highlighting sustainable business models for frontier labs, agents maturing into useful software, and automated code generation shifting software engineering discipline.</li>
+<li><b>Why it matters:</b> Signals that AI agents have transitioned from speculative tech into practical, tool-executing software categories.</li>
+<li><b>Hype check:</b> Represents a solid, practitioner-led assessment rather than speculative marketing.</li>
+<li><b>Verdict:</b> Learn</li>
+<li><b>Your angle:</b> Direct connection to your AI engineering track; builds skills in designing execution loops where models reason, invoke tools, inspect results, and manage state/APIs beyond static single-turn prompts.</li>
+<li><b>Source:</b> <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Simon Willison</a></li>
 </ul>
-<h3>SpaceX Super Intelligence Releases Grok 5 and River-1-Base</h3>
+<h3>Plaud Security Breach Exposes Private Audio and Transcripts</h3>
 <ul>
-<li><b>What happened</b>: Frontier labs launched Grok 5 and River-1-Base with minimal technical documentation beyond launch claims.</li>
-<li><b>Why it matters</b>: Highlights the rapid pace of foundation model announcements.</li>
-<li><b>Hype check</b>: Heavy marketing hype until independent benchmarks and evaluation datasets arrive.</li>
-<li><b>Verdict</b>: Ignore.</li>
-<li><b>Your angle</b>: Reinforces discipline in LLM tooling to avoid jumping at every new checkpoint without strict eval harnesses and price-to-performance testing.</li>
-<li><b>Source</b>: <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Grok 5 and River-1-Base (Simon Willison)</a></li>
+<li><b>What happened:</b> Hardware maker Plaud suffered a data breach exposing customer data, including private audio recordings, automated transcriptions, and summaries, to an unauthorized actor.</li>
+<li><b>Why it matters:</b> Highlights a severe, real-world data exposure risk inherent in connected smart hardware and cloud-reliant recording devices.</li>
+<li><b>Hype check:</b> A practical engineering failure and tangible data exposure event.</li>
+<li><b>Verdict:</b> Learn</li>
+<li><b>Your angle:</b> Ties directly to your automation engineering track and job card automation pipeline; reinforces the necessity of strict data governance, zero-trust access, payload encryption, and automated purging.</li>
+<li><b>Source:</b> <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">The Verge AI</a></li>
 </ul>
-<h3>Meta's $27 Billion AI Data Centre Scale</h3>
+<h3>Anthropic Unintentionally Leaks User Data to Third Party</h3>
 <ul>
-<li><b>What happened</b>: Meta is constructing a $27 billion data centre in Louisiana projected to use three times the electricity of New Orleans, requiring three new gas plants.</li>
-<li><b>Why it matters</b>: Demonstrates the physical infrastructure, capital, and energy constraints limiting large-scale compute.</li>
-<li><b>Hype check</b>: Undeniable physical reality of utility-scale energy demand.</li>
-<li><b>Verdict</b>: Learn.</li>
-<li><b>Your angle</b>: Highlights the necessity of token efficiency, caching, and cost control for Project Jarvis and operational automation workflows.</li>
-<li><b>Source</b>: <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">2026’s biggest power play (The Verge AI)</a></li>
+<li><b>What happened:</b> Anthropic revealed it transmitted user chat titles and location data to third-party fraud prevention service Sift over a two-year period, despite the vendor not requiring the data.</li>
+<li><b>Why it matters:</b> Demonstrates the ongoing operational hazard of over-broad telemetry and payload leakage across external boundaries.</li>
+<li><b>Hype check:</b> A real engineering post-mortem regarding unintended network data transmission.</li>
+<li><b>Verdict:</b> Learn</li>
+<li><b>Your angle:</b> Connects to your Project Jarvis workflow and third-party API integrations; develops telemetry sanitization skills, defensive data contracts, and outbound payload auditing.</li>
+<li><b>Source:</b> <a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">The Verge AI</a></li>
 </ul>
 <h2>Automation Opportunity</h2>
 <ul>
-<li><b>What it is</b>: Client-Side Document Preflight Validator built with client-side JavaScript.</li>
-<li><b>Problem it solves</b>: Prevents downstream print failures (e.g., Claude2InDesign) and avoids burning compute/API costs on invalid input files.</li>
-<li><b>Free to try</b>: Yes, completely free to implement inside internal interfaces.</li>
-<li><b>Skill gained</b>: Defensive API integration and front-end preflight validation.</li>
+<li><b>What it is:</b> Automated Preflight Data Redaction Middleware for outbound analytics.</li>
+<li><b>Problem it solves:</b> Intercepts outgoing payloads, validates keys against an allow-list schema, and strips extraneous identifiers or operational data before sending.</li>
+<li><b>Free to try:</b> Yes, entirely free using standard Python and lightweight libraries.</li>
+<li><b>Skill gained:</b> Telemetry sanitization and defensive API integration.</li>
 </ul>
-<h2>Learning Moment: prompt caching, token budgets, and cost control</h2>
+<h2>Learning Moment: Cloud Deployment Options for Small Services</h2>
 <ul>
-<li>Incurring full input/output costs repeatedly across agent loops or identical system prompts causes unnecessary financial waste and latency.</li>
-<li>Prompt caching stores static prefix token activations in memory, reducing latency by up to 80% and slashing token costs.</li>
-<li>Prompts must be ordered with static elements (tool definitions, system instructions) first, and dynamic variables at the end.</li>
-<li>Token budgets enforce programmatic, deterministic hard limits on inputs and outputs to stop hallucinations and bound operational expenses.</li>
-<li><b>Example:</b> A background worker extracting invoice summaries programmatically truncates or rejects inputs over 5,000 tokens and enforces a strict 200-token generation ceiling to terminate infinite loops.</li>
+<li>Static hosting is strictly reserved for frontend builds like React.</li>
+<li>Serverless compute saves money on idle workloads by running code on demand, but suffers from cold starts and execution timeouts on long-running tasks.</li>
+<li>Containerized platform-as-a-service (PaaS) runs Docker containers continuously, providing local parity, steady webhook endpoints, and reliable execution loops.</li>
+<li><b>Example:</b> Running a small FastAPI backend on a PaaS using a clean Docker container to avoid cold-start timeouts cutting off webhook automation loops.</li>
 </ul>
 <h2>Career Move</h2>
 <ul>
-<li>Frame the Job Card print automation project as a resilient, low-overhead edge automation case study on your GitHub and CV.</li>
-<li>Emphasise designing around free-tier API constraints, strict input validation, and zero-cost background logging rather than presenting it as a toy demo.</li>
+<li>Frame your Claude-to-InDesign automation project as a deterministic compiler and output validator for non-deterministic model outputs.</li>
+<li>Highlight your automated QA checks and rigid guardrails that sanitize raw generation data and map it strictly into native structural assets like paragraph styles and fonts.</li>
 </ul>
 <h2>Today's Mission</h2>
-<p>Build a standalone Python script to defensively estimate, validate, and budget token usage against fixed cost thresholds.</p>
+<p>Create a small configuration file for deploying a containerized web service to a cloud platform.</p>
 <ul>
-<li>☐ Create a standalone Python script with a function that takes a text string input.</li>
-<li>☐ Implement an estimation of the token count using character length or a lightweight counter.</li>
-<li>☐ Validate the count against a strict threshold of 500 tokens and raise a clear error if exceeded.</li>
-<li>☐ Return a structured dictionary with the text, token count, and estimated cost calculated from a fixed per-thousand-token rate.</li>
+<li>☐ Create a basic Procfile for cloud container platforms.</li>
+<li>☐ Define production server commands using Gunicorn or Uvicorn for your FastAPI app.</li>
+<li>☐ Configure the host and port binding.</li>
+<li>☐ Specify the target worker count for the deployment environment.</li>
 </ul>

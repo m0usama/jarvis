@@ -1,11 +1,6 @@
 {
- "curriculum_index": 82,
+ "curriculum_index": 83,
  "seen": [
-  "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-  "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-  "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-  "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/",
-  "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
   "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
   "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
@@ -400,10 +395,14 @@
   "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
  ],
  "missions": [
-  "Create a local docker-compose setup combining FastAPI and Caddy.",
   "Write a Python script using Pydantic to validate structured JSON outputs.",
   "Write a Python script using regular expressions to detect prompt injection phrases in incoming text.",
   "Write a Python script using pandas to generate and log basic summary metrics from a CSV dataset.",
@@ -432,10 +431,10 @@
   "Write a Python script implementing a threaded producer consumer queue using the standard queue library.",
   "Write a Python script that validates the presence of an environment variable and masks the secret during logging.",
   "Write a Python script that records execution timing, inputs, and outputs across a multi-step task to a structured JSON log.",
-  "Write a Python script that calculates token counts and enforces a strict token budget threshold."
+  "Write a Python script that calculates token counts and enforces a strict token budget threshold.",
+  "Write a deployment configuration file specifying Uvicorn host, port binding, and worker count for a containerized service."
  ],
  "opportunities": [
-  "Automated FastAPI Webhook Validation Microservice Architecture",
   "Automated supplier price list data extraction pipeline",
   "FastAPI request validation with Pydantic",
   "Lightweight local webhook event logging",
@@ -464,6 +463,7 @@
   "Event driven file ingestion background worker",
   "Automated git pre-commit secrets audit worker",
   "Automated static configuration pipeline exporter",
-  "Client-Side Document Preflight Validator"
+  "Client-Side Document Preflight Validator",
+  "Automated Preflight Data Redaction Middleware"
  ]
 }

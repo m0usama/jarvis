@@ -1,10 +1,11 @@
-# Sources for 2027-01-01 (full)
+# Sources for 2027-01-02 (full)
 
-Learning concept: Prompt caching, token budgets and cost control
+Learning concept: Cloud deployment options for small services
 
-- [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) (Simon Willison, 01 Jan 01:39 UTC)
-- [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/) (Simon Willison, 31 Dec 23:47 UTC)
-- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison, 31 Dec 23:33 UTC)
-- [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/) (TechCrunch AI, 31 Dec 19:27 UTC)
-- [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/) (TechCrunch AI, 31 Dec 18:30 UTC)
-- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) (The Verge AI, 31 Dec 07:00 UTC)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison, 01 Jan 23:58 UTC)
+- [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) (The Verge AI, 01 Jan 16:08 UTC)
+- [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/) (TechCrunch AI, 01 Jan 18:00 UTC)
+- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) (The Verge AI, 01 Jan 11:56 UTC)
+- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) (The Verge AI, 01 Jan 08:00 UTC)
+
+Feeds that failed: Google DeepMind
